@@ -13,6 +13,7 @@ nav.top .brand{margin-right:auto;font-weight:600;letter-spacing:.18em;color:#fff
 nav.top a:hover{color:#fff}
 /* doorway hero */
 .hero{position:relative;min-height:820px;display:flex;flex-direction:column;background:#000 url(hero.webp) center bottom/cover no-repeat;overflow:hidden}
+.hero .moon{position:absolute;right:clamp(28px,9vw,160px);top:150px;width:52px;height:52px;pointer-events:none}
 .hero .in{padding:150px clamp(20px,4vw,56px) 0;max-width:960px}
 .eyebrow{font-size:13px;font-weight:500;letter-spacing:.4em;color:var(--dim)}
 .hero h1{margin-top:22px;font:200 clamp(40px,5.2vw,68px)/1.08 var(--thin)}
@@ -110,5 +111,5 @@ svg.fan text{fill:rgba(255,255,255,.6);font-size:11px}
  .banner::after{width:240px;height:240px;right:-80px;top:20px;opacity:.5}
  nav.top{gap:16px}nav.top a:not(.brand){display:none}
  table thead th:nth-child(n+4),table tbody td:nth-child(n+4){display:none}
- .hero{min-height:760px}.hero .in{padding-top:120px}.counts{gap:16px 34px}.counts div{font-size:36px}
+ .hero{min-height:760px}.hero .moon{display:none}.hero .in{padding-top:120px}.counts{gap:16px 34px}.counts div{font-size:36px}
 }
