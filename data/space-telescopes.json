@@ -32,6 +32,10 @@
         "name": "X-ray",
         "phrase": "X-rays"
       },
+      "uv": {
+        "name": "Ultraviolet",
+        "phrase": "ultraviolet light"
+      },
       "uvOptIR": {
         "name": "UV / visible / IR",
         "phrase": "ultraviolet, visible and infrared light"
@@ -51,6 +55,24 @@
       "microwave": {
         "name": "Microwave",
         "phrase": "microwaves"
+      }
+    },
+    "fate.kind": {
+      "working": {
+        "name": "Still working",
+        "short": "Working"
+      },
+      "offInOrbit": {
+        "name": "Switched off, still circling Earth",
+        "short": "Off, circling Earth"
+      },
+      "offAroundSun": {
+        "name": "Switched off, now circling the Sun",
+        "short": "Off, circling the Sun"
+      },
+      "reentered": {
+        "name": "Came back down and burned up",
+        "short": "Came down"
       }
     }
   },
@@ -94,7 +116,12 @@
           "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-restarts-science-in-new-pointing-mode"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Still working, about 480 km up and slowly sinking. STScI expects it to fall back into the air around mid-2033."
+      }
     },
     {
       "id": "chandra",
@@ -126,7 +153,12 @@
           "url": "https://chandra.harvard.edu/press/chandraStatus.html"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Still working, on its long, high orbit around Earth."
+      }
     },
     {
       "id": "fermi",
@@ -158,7 +190,12 @@
           "url": "https://fermi.gsfc.nasa.gov/science/eteu/about"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Still working, about 535 km up."
+      }
     },
     {
       "id": "tess",
@@ -190,7 +227,12 @@
           "url": "https://heasarc.gsfc.nasa.gov/docs/tess/what-is-tess.html"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Still working, on its long orbit in step with the Moon."
+      }
     },
     {
       "id": "xmm",
@@ -226,7 +268,12 @@
           "url": "https://www.esa.int/Science_Exploration/Space_Science/ESA_science_missions_get_green_light_for_new_discoveries"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Still working, on its long, high orbit around Earth."
+      }
     },
     {
       "id": "jwst",
@@ -268,7 +315,12 @@
           "url": "https://ntrs.nasa.gov/api/citations/20190028877/downloads/20190028877.pdf"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-25",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Still working, in orbit around L2."
+      }
     },
     {
       "id": "gaia",
@@ -304,7 +356,12 @@
           "url": "https://sci.esa.int/web/gaia/-/40130-service-module"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-25",
+      "fate": {
+        "kind": "offAroundSun",
+        "date": "2025-03-27",
+        "text": "Switched off 27 Mar 2025. Pushed away from L2 first, so it now circles the Sun on its own."
+      }
     },
     {
       "id": "euclid",
@@ -341,7 +398,12 @@
           "url": "https://cnes.fr/en/node/2969"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Still working, in orbit around L2."
+      }
     },
     {
       "id": "planck",
@@ -377,7 +439,12 @@
           "url": "https://wiki.cosmos.esa.int/planck-legacy-archive/index.php/Survey_scanning_and_performance"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-25",
+      "fate": {
+        "kind": "offAroundSun",
+        "date": "2013-10-23",
+        "text": "Switched off 23 Oct 2013. Pushed away from L2 first, so it now circles the Sun on its own."
+      }
     },
     {
       "id": "roman",
@@ -413,7 +480,12 @@
           "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Reached its orbit around L2 on 8 Dec 2026. Being checked out before science starts."
+      }
     },
     {
       "id": "spitzer",
@@ -445,7 +517,12 @@
           "url": "https://science.nasa.gov/missions/spitzer/nasas-spitzer-space-telescope-ends-mission-of-astronomical-discovery"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-25",
+      "fate": {
+        "kind": "offAroundSun",
+        "date": "2020-01-30",
+        "text": "Switched off 30 Jan 2020. Still circling the Sun, slowly falling farther behind Earth."
+      }
     },
     {
       "id": "kepler",
@@ -477,7 +554,429 @@
           "url": "https://www.nasa.gov/news-release/nasa-retires-kepler-space-telescope-passes-planet-hunting-torch"
         }
       ],
-      "checked": "2026-11-25"
+      "checked": "2026-11-25",
+      "fate": {
+        "kind": "offAroundSun",
+        "date": "2018-10-30",
+        "text": "Retired 30 Oct 2018 when its fuel ran out. Still circling the Sun, trailing behind Earth."
+      }
+    },
+    {
+      "id": "compton",
+      "name": "Compton",
+      "fullName": "Compton Gamma Ray Observatory",
+      "agencies": [
+        "nasa"
+      ],
+      "agenciesText": "NASA",
+      "status": "retired",
+      "dates": {
+        "launch": "1991-04-05",
+        "end": "2000-06-04"
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Low Earth orbit, about 450 km up, tilted 28.5°. Raised twice with its own fuel (1993, 1997).",
+        "altitudeKm": 450
+      },
+      "band": "gammaRay",
+      "wavelengths": "Gamma rays, 20 keV to 30 GeV",
+      "aperture": "No mirror: four gamma-ray instruments (BATSE, OSSE, COMPTEL, EGRET). It weighed 16 tonnes.",
+      "highlight": "Caught about 2,700 gamma-ray bursts, about one a day, from all over the sky, which showed most come from distant galaxies. Made the first map of the whole sky above 100 MeV.",
+      "whyThere": "Gamma rays never reach the ground. It was carried up by the Space Shuttle Atlantis, which sets a low orbit tilted 28.5°, the latitude of Kennedy Space Center.",
+      "stationKeeping": "**Pointing.** Gyroscopes sensed its turning. When one of its three gyros failed in December 1999, NASA decided to bring it down while it could still be steered safely.\n\n**Orbit.** Thin air pulled it lower, so it fired its own thrusters to climb from 340 to 450 km in 1993 and from 440 to 515 km in 1997.",
+      "fate": {
+        "kind": "reentered",
+        "date": "2000-06-04",
+        "text": "Steered down into the Pacific Ocean on 4 Jun 2000. NASA's first deliberate, controlled deorbit of a satellite; pieces that survived fell in the sea."
+      },
+      "sources": [
+        {
+          "title": "Compton Gamma Ray Observatory (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Compton_Gamma_Ray_Observatory"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "rosat",
+      "name": "ROSAT",
+      "fullName": "Röntgensatellit",
+      "agencies": [
+        "dlr",
+        "nasa"
+      ],
+      "agenciesText": "DLR (Germany), with NASA and the UK",
+      "status": "retired",
+      "dates": {
+        "launch": "1990-06-01",
+        "end": "1999-02-12"
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Low Earth orbit, started 580 km up, tilted 53°. Air drag lowered it over 21 years.",
+        "altitudeKm": 580
+      },
+      "band": "xRay",
+      "wavelengths": "X-rays, 0.1–2 keV, plus extreme ultraviolet (UK Wide Field Camera)",
+      "aperture": "84 cm nested X-ray mirrors",
+      "highlight": "Its six-month all-sky survey found more than 150,000 X-ray sources. Also saw X-rays from comets for the first time.",
+      "whyThere": "X-rays need space. It launched from Cape Canaveral on a Delta II into a 580 km orbit; built for 18 months, it worked for more than 8 years.",
+      "stationKeeping": "**Pointing.** Held steady on three axes by reaction wheels, steered by star sensors. In 1998 its main star tracker failed, and later a reaction wheel hit its top speed during a turn; it lost control and sunlight damaged a camera. It was switched off in 1999.\n\n**Orbit.** No thrusters to hold it up, so air drag slowly brought it down.",
+      "fate": {
+        "kind": "reentered",
+        "date": "2011-10-23",
+        "text": "Fell back uncontrolled on 23 Oct 2011, over the Bay of Bengal east of India, 12 years after it was switched off."
+      },
+      "sources": [
+        {
+          "title": "ROSAT (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/ROSAT"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "iue",
+      "name": "IUE",
+      "fullName": "International Ultraviolet Explorer",
+      "agencies": [
+        "nasa",
+        "esa"
+      ],
+      "agenciesText": "NASA / ESA / UK (SERC)",
+      "status": "retired",
+      "dates": {
+        "launch": "1978-01-26",
+        "end": "1996-09-30"
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Geosynchronous: one lap per day, 25,700 to 45,900 km out, tilted 28.6°.",
+        "altitudeKm": null
+      },
+      "band": "uv",
+      "wavelengths": "Ultraviolet, 115–320 nm",
+      "aperture": "45 cm mirror",
+      "highlight": "Ran for 18 years, more than 104,000 observations. Showed the star that exploded as Supernova 1987A was a blue supergiant, a surprise to theorists.",
+      "whyThere": "Its lap matches one turn of Earth, so it hung over the Atlantic and stayed in view of its ground stations for many hours. Astronomers ran it live, like a telescope on the ground.",
+      "stationKeeping": "**Pointing.** Gyroscopes held it steady. Five of its six gyros failed over the years; at the end it pointed with one gyro plus Sun and star sensors.\n\n**Orbit.** Small rocket firings now and then kept it near its spot over the Atlantic.",
+      "fate": {
+        "kind": "offInOrbit",
+        "date": "1996-09-30",
+        "text": "Switched off 30 Sep 1996 for budget reasons, still working. Left in its high orbit, drifting slowly west."
+      },
+      "sources": [
+        {
+          "title": "International Ultraviolet Explorer (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/International_Ultraviolet_Explorer"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "iras",
+      "name": "IRAS",
+      "fullName": "Infrared Astronomical Satellite",
+      "agencies": [
+        "nasa"
+      ],
+      "agenciesText": "NASA / Netherlands (NIVR) / UK (SERC)",
+      "status": "retired",
+      "dates": {
+        "launch": "1983-01-25",
+        "end": "1983-11-21"
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Sun-synchronous polar orbit, about 900 km up, tilted 99°.",
+        "altitudeKm": 900
+      },
+      "band": "infrared",
+      "wavelengths": "Infrared, 12, 25, 60 and 100 µm",
+      "aperture": "57 cm mirror, cooled to 2 K by liquid helium",
+      "highlight": "The first survey of the whole sky in infrared: about 350,000 sources, many of them galaxies busy making stars. Found a dust disk around Vega and 6 comets.",
+      "whyThere": "Infrared needs a cold telescope above the air. An orbit over the poles that follows the line between day and night let it sweep the whole sky while keeping its cold side away from the Sun and Earth.",
+      "fate": {
+        "kind": "offInOrbit",
+        "date": "1983-11-21",
+        "text": "Its helium ran out on 21 Nov 1983, after 10 months. Still circling Earth about 900 km up; in Jan 2020 it was predicted to pass about 12 m from another dead satellite, and no new debris was seen."
+      },
+      "sources": [
+        {
+          "title": "IRAS (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/IRAS"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "cobe",
+      "name": "COBE",
+      "fullName": "Cosmic Background Explorer",
+      "agencies": [
+        "nasa"
+      ],
+      "agenciesText": "NASA",
+      "status": "retired",
+      "dates": {
+        "launch": "1989-11-18",
+        "end": "1993-12-23"
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Sun-synchronous polar orbit, 900 km up, tilted 99°.",
+        "altitudeKm": 900
+      },
+      "band": "microwave",
+      "wavelengths": "Microwave (31–90 GHz) and infrared (1–300 µm)",
+      "aperture": "Three instruments, no big mirror: DMR, DIRBE, FIRAS",
+      "highlight": "Showed the leftover glow of the Big Bang is a perfect 2.7 K glow with tiny ripples, one part in 100,000. Its leaders won the 2006 Nobel Prize in Physics.",
+      "whyThere": "An orbit over the poles that follows the line between day and night kept the Sun and Earth to one side and let COBE scan the whole sky every six months. At 900 km it stayed above most of the air but below the radiation belts.",
+      "stationKeeping": "**Pointing.** COBE spun slowly, 0.8 turns a minute, sweeping its instruments around the sky. Two momentum wheels spinning the other way cancelled its spin so it could be steered easily.\n\n**Orbit.** None needed at 900 km.",
+      "fate": {
+        "kind": "offInOrbit",
+        "date": "1993-12-23",
+        "text": "Science ended 23 Dec 1993. Still circling Earth about 900 km up."
+      },
+      "sources": [
+        {
+          "title": "Cosmic Background Explorer (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Cosmic_Background_Explorer"
+        },
+        {
+          "title": "COBE in orbit (SatNOGS)",
+          "url": "https://db.satnogs.org/satellite/20322"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "wmap",
+      "name": "WMAP",
+      "fullName": "Wilkinson Microwave Anisotropy Probe",
+      "agencies": [
+        "nasa"
+      ],
+      "agenciesText": "NASA (with Princeton)",
+      "status": "retired",
+      "dates": {
+        "launch": "2001-06-30",
+        "end": "2010-08-19"
+      },
+      "location": {
+        "kind": "sunEarthL2",
+        "orbit": "Worked from an orbit around L2, 1.5 million km from Earth: the first mission to stay there for years.",
+        "altitudeKm": null
+      },
+      "band": "microwave",
+      "wavelengths": "Microwave, 23–94 GHz in 5 bands",
+      "aperture": "Two back-to-back 1.4 × 1.6 m dishes",
+      "highlight": "Measured the age of the universe, 13.77 billion years, and what it is made of: about 5% ordinary matter, 24% dark matter, 71% dark energy.",
+      "whyThere": "It compared the microwave glow in two directions at once, so it needed a very steady temperature and no Earth in view. At L2 the Sun, Earth and Moon stayed behind its shield.",
+      "stationKeeping": "**Pointing.** It spun once every 2 minutes 9 seconds while its spin axis slowly circled, sweeping its two dishes over the sky. Three reaction wheels and eight small hydrazine thrusters steered it.\n\n**Orbit.** Small thruster burns kept it on its loop around L2.",
+      "fate": {
+        "kind": "offAroundSun",
+        "date": "2010-10-20",
+        "text": "Switched off 20 Oct 2010 after 9 years. Pushed away from L2 first, so it now circles the Sun on its own."
+      },
+      "sources": [
+        {
+          "title": "Wilkinson Microwave Anisotropy Probe (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Wilkinson_Microwave_Anisotropy_Probe"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "herschel",
+      "name": "Herschel",
+      "fullName": "Herschel Space Observatory",
+      "agencies": [
+        "esa",
+        "nasa"
+      ],
+      "agenciesText": "ESA (with NASA)",
+      "status": "retired",
+      "dates": {
+        "launch": "2009-05-14",
+        "end": "2013-04-29"
+      },
+      "location": {
+        "kind": "sunEarthL2",
+        "orbit": "Worked from a halo orbit around L2, 1.5 million km from Earth.",
+        "altitudeKm": null
+      },
+      "band": "infrared",
+      "wavelengths": "Far infrared and submillimetre, 55–672 µm",
+      "aperture": "3.5 m mirror",
+      "highlight": "Found cold water vapour around a young star and on the dwarf planet Ceres, and oxygen molecules in space.",
+      "whyThere": "Its detectors were cooled by liquid helium, so it needed a cold place with the Sun, Earth and Moon all on one side. L2 gave that. It launched on the same Ariane 5 as Planck.",
+      "fate": {
+        "kind": "offAroundSun",
+        "date": "2013-06-17",
+        "text": "Its helium ran out on 29 Apr 2013. Switched off 17 Jun 2013 after being pushed away from L2; now circles the Sun on its own."
+      },
+      "sources": [
+        {
+          "title": "Herschel Space Observatory (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Herschel_Space_Observatory"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "einstein",
+      "name": "Einstein",
+      "fullName": "Einstein Observatory (HEAO-2)",
+      "agencies": [
+        "nasa"
+      ],
+      "agenciesText": "NASA",
+      "status": "retired",
+      "dates": {
+        "launch": "1978-11-13",
+        "end": "1981-04"
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Low Earth orbit, about 470 km up, tilted 23.5°.",
+        "altitudeKm": 470
+      },
+      "band": "xRay",
+      "wavelengths": "X-rays, 0.15–4.5 keV",
+      "aperture": "One large grazing-incidence X-ray mirror",
+      "highlight": "The first X-ray telescope in space that took real pictures. Found about 5,000 X-ray sources and showed that ordinary stars give off X-rays too.",
+      "whyThere": "X-rays need space. It flew in a low orbit, launched from Cape Canaveral.",
+      "stationKeeping": "**Pointing.** Small thrusters helped point it. When their fuel ran out in April 1981, the mission ended.\n\n**Orbit.** No boosts; air drag slowly pulled it down.",
+      "fate": {
+        "kind": "reentered",
+        "date": "1982",
+        "text": "Fell back into the air and burned up in 1982, about a year after its fuel ran out."
+      },
+      "sources": [
+        {
+          "title": "Einstein Observatory (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Einstein_Observatory"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hipparcos",
+      "name": "Hipparcos",
+      "fullName": "High Precision Parallax Collecting Satellite",
+      "agencies": [
+        "esa"
+      ],
+      "agenciesText": "ESA",
+      "status": "retired",
+      "dates": {
+        "launch": "1989-08-08",
+        "end": "1993-08"
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Stuck in a long oval orbit, 500 to 35,800 km up, one lap every 10.6 hours. It was meant to be geostationary, but its kick motor never fired.",
+        "altitudeKm": null
+      },
+      "band": "optical",
+      "wavelengths": "Visible light",
+      "aperture": "29 cm mirror",
+      "highlight": "Measured positions and distances of 118,218 stars to about a thousandth of an arcsecond, plus over a million more in the Tycho catalogues.",
+      "whyThere": "Star positions this exact can't be measured through the shimmering air. The plan was a fixed spot above the equator. After the motor failure the mission still worked from the oval orbit, and beat its accuracy goal.",
+      "stationKeeping": "**Pointing.** No reaction wheels: it spun slowly, 11.25 turns a day, with its spin axis held 43° from the Sun and slowly circling, so it swept the whole sky again and again.\n\n**Orbit.** None: it stayed in the orbit the failed motor left it in.",
+      "fate": {
+        "kind": "offInOrbit",
+        "date": "1993-08",
+        "text": "Switched off Aug 1993. Still in its long oval orbit around Earth (tracked Dec 2026)."
+      },
+      "sources": [
+        {
+          "title": "Hipparcos (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Hipparcos"
+        },
+        {
+          "title": "Hipparcos orbit data (TLE)",
+          "url": "https://tle.ivanstanojevic.me/api/tle/20169"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "wise",
+      "name": "WISE / NEOWISE",
+      "fullName": "Wide-field Infrared Survey Explorer",
+      "agencies": [
+        "nasa"
+      ],
+      "agenciesText": "NASA (JPL)",
+      "status": "retired",
+      "dates": {
+        "launch": "2009-12-14",
+        "end": "2024-08-08"
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Sun-synchronous polar orbit, about 525 km up at launch, tilted 97.5°.",
+        "altitudeKm": 525
+      },
+      "band": "infrared",
+      "wavelengths": "Infrared, 3.4, 4.6, 12 and 22 µm",
+      "aperture": "40 cm mirror",
+      "highlight": "Mapped the whole sky in infrared, found the coldest known brown dwarfs, then as NEOWISE hunted asteroids: 399 near-Earth objects, including 66 that could one day come close to Earth.",
+      "whyThere": "An orbit over the poles along the line between day and night kept its cold telescope away from the Sun and let it sweep the whole sky.",
+      "fate": {
+        "kind": "reentered",
+        "date": "2024-11-02",
+        "text": "Air drag pulled it down, and it burned up on 2 Nov 2024, three months after its last survey."
+      },
+      "sources": [
+        {
+          "title": "Wide-field Infrared Survey Explorer (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Wide-field_Infrared_Survey_Explorer"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "integral",
+      "name": "INTEGRAL",
+      "fullName": "International Gamma-Ray Astrophysics Laboratory",
+      "agencies": [
+        "esa",
+        "roscosmos",
+        "nasa"
+      ],
+      "agenciesText": "ESA (with Russia and NASA)",
+      "status": "retired",
+      "dates": {
+        "launch": "2002-10-17",
+        "end": "2025-02-28"
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Long oval orbit, about 2,000 to 150,000 km out, tilted 68°. One lap takes about 2.7 days.",
+        "altitudeKm": null
+      },
+      "band": "gammaRay",
+      "wavelengths": "Gamma rays and X-rays, 3 keV to 10 MeV, plus a small visible-light camera",
+      "aperture": "No mirror: coded-mask imager (IBIS) and spectrometer (SPI)",
+      "highlight": "Spent 22 years watching the gamma-ray sky. Caught the gamma rays from the first neutron-star merger seen in gravitational waves (2017).",
+      "whyThere": "Gamma rays need space, and the long oval orbit keeps it above the radiation belts most of the time, for long, uninterrupted looks. It launched from Baikonur on a Russian Proton rocket.",
+      "stationKeeping": "**Orbit.** In 2015 it used about half its remaining fuel to reshape its orbit, so that it will fall back safely over the far south.",
+      "fate": {
+        "kind": "offInOrbit",
+        "date": "2025-02-28",
+        "text": "Science ended 28 Feb 2025. Still circling Earth; a 2015 burn set it up to fall back safely in 2029."
+      },
+      "sources": [
+        {
+          "title": "INTEGRAL (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/INTEGRAL"
+        }
+      ],
+      "checked": "2026-12-17"
     }
   ]
 }
