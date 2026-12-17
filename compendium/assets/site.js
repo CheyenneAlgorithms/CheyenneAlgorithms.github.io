@@ -78,6 +78,6 @@
     th.addEventListener('click', function () { sortBy(th, th.classList.contains('asc') ? -1 : 1); });
   });
   var first = table.querySelectorAll('th')[+table.dataset.sort || 0];
-  if (first) sortBy(first, 1);
+  if (first) sortBy(first, table.dataset.dir === 'desc' ? -1 : 1);
   apply();
 })();
