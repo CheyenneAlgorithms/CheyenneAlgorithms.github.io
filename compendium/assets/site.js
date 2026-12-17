@@ -49,7 +49,7 @@
     rows.forEach(function (r) {
       var ok = r.textContent.toLowerCase().indexOf(t) >= 0;
       Object.keys(groups).forEach(function (g) {
-        if (g === 'own') { if (groups.own.length && r.dataset.own !== '1') ok = false; }
+        if (g === 'own' || g === 'hist') { if (groups[g].length && r.dataset[g] !== '1') ok = false; }
         else if (groups[g].indexOf(r.dataset[g]) < 0) ok = false;
       });
       r.style.display = ok ? '' : 'none';

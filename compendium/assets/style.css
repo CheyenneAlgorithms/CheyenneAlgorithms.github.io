@@ -138,3 +138,4 @@ svg.fan text{fill:rgba(255,255,255,.6);font-size:11px}
 /* tag for light band / kind (the old class "band" also matched the page band section and got its margins) */
 .tag.kind{background:rgba(143,199,255,.15);color:var(--blue)}
 .official{display:inline-block;margin-top:14px;font-size:15px;font-weight:500;color:var(--gold)}.official:hover{text-decoration:underline}
+.tag.f-historic{background:rgba(255,210,77,.16);color:var(--gold);font-style:normal;margin-left:6px;font-size:11px;padding:2px 8px;vertical-align:1px}.banner .tag.f-historic{margin-left:0;font-size:12px;padding:4px 10px}
