@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "category": "space-telescopes",
+  "title": "Space telescopes",
+  "description": "Telescopes that observe from space: where they orbit, what light they see, and how they keep pointing.",
+  "labels": {
+    "status": {
+      "active": "Active",
+      "commissioning": "Commissioning",
+      "retired": "Retired"
+    },
+    "location.kind": {
+      "earthOrbit": {
+        "name": "Earth orbit",
+        "blurb": "Circles Earth. In Sun view these sit inside Earth's dot."
+      },
+      "sunEarthL2": {
+        "name": "Sun–Earth L2",
+        "blurb": "About 1.5 million km from Earth, on the side away from the Sun."
+      },
+      "sunOrbit": {
+        "name": "Own orbit around the Sun",
+        "blurb": "Trails behind Earth on its own path around the Sun."
+      }
+    },
+    "band": {
+      "gammaRay": {
+        "name": "Gamma ray",
+        "phrase": "gamma rays"
+      },
+      "xRay": {
+        "name": "X-ray",
+        "phrase": "X-rays"
+      },
+      "uvOptIR": {
+        "name": "UV / visible / IR",
+        "phrase": "ultraviolet, visible and infrared light"
+      },
+      "optical": {
+        "name": "Visible",
+        "phrase": "visible light"
+      },
+      "optIR": {
+        "name": "Visible / IR",
+        "phrase": "visible and infrared light"
+      },
+      "infrared": {
+        "name": "Infrared",
+        "phrase": "infrared light"
+      },
+      "microwave": {
+        "name": "Microwave",
+        "phrase": "microwaves"
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "hubble",
+      "name": "Hubble",
+      "fullName": "Hubble Space Telescope",
+      "agencies": [
+        "nasa",
+        "esa"
+      ],
+      "agenciesText": "NASA / ESA",
+      "status": "active",
+      "dates": {
+        "launch": "1990-04-24",
+        "end": null
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Low Earth orbit, about 480 km up and slowly sinking. Circles Earth about every 95 minutes. STScI expects it to fall back into the air around mid-2033.",
+        "altitudeKm": 480
+      },
+      "band": "uvOptIR",
+      "wavelengths": "Ultraviolet, visible and near-infrared",
+      "aperture": "2.4 m mirror",
+      "highlight": "Pinned down the expansion rate and age of the universe (about 13.8 billion years), and helped show the expansion is speeding up.",
+      "whyThere": "Above the air, which blurs starlight and blocks most ultraviolet. The low orbit was chosen so Space Shuttle crews could reach it: astronauts repaired and upgraded it on five servicing missions (1993–2009).",
+      "stationKeeping": "**Pointing.** Yes, Hubble uses gyroscopes, but only to sense how it is turning. Four reaction wheels do the turning, and fine guidance sensors lock onto guide stars for the last tiny correction. Magnetic torquers push against Earth's magnetic field to unload the wheels. Only two of its six gyros still work, so since June 2024 it has observed with just one, keeping the other in reserve.\n\n**Orbit.** Hubble has no thrusters at all, so nothing holds its orbit up. Thin air drags it slowly lower, and only a boost from a visiting spacecraft could raise it.",
+      "sources": [
+        {
+          "title": "Mission page",
+          "url": "https://hst-docs.stsci.edu/hstos"
+        },
+        {
+          "title": "Hubble one-gyro mode (NASA)",
+          "url": "https://science.nasa.gov/mission/hubble/observatory/design/hubble-one-gyro-mode/"
+        },
+        {
+          "title": "Hubble restarts science, June 2024 (NASA)",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-restarts-science-in-new-pointing-mode"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "chandra",
+      "name": "Chandra",
+      "fullName": "Chandra X-ray Observatory",
+      "agencies": [
+        "nasa"
+      ],
+      "agenciesText": "NASA",
+      "status": "active",
+      "dates": {
+        "launch": "1999-07-23",
+        "end": null
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Very elliptical high orbit, about 14,300 km to 134,500 km up. One lap takes about 64 hours.",
+        "altitudeKm": null
+      },
+      "band": "xRay",
+      "wavelengths": "X-rays, about 0.1–10 keV",
+      "aperture": "1.2 m nested X-ray mirrors",
+      "highlight": "Sharpest X-ray images ever taken: black holes, supernova remnants, and the Bullet Cluster evidence for dark matter.",
+      "whyThere": "Earth's air absorbs X-rays completely, so X-ray telescopes must fly in space. The long, high orbit keeps Chandra above the radiation belts most of the time and lets it stare at one target for many hours without Earth getting in the way.",
+      "stationKeeping": "**Pointing.** Reaction wheels turn and hold it, steered by star trackers and gyros. Small thrusters unload the wheels now and then.\n\n**Orbit.** Its high orbit is far above the air, so it needs no regular boosts.",
+      "sources": [
+        {
+          "title": "Mission page",
+          "url": "https://chandra.harvard.edu/press/chandraStatus.html"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "fermi",
+      "name": "Fermi",
+      "fullName": "Fermi Gamma-ray Space Telescope",
+      "agencies": [
+        "nasa"
+      ],
+      "agenciesText": "NASA (with DOE and partners in France, Germany, Italy, Japan, Sweden)",
+      "status": "active",
+      "dates": {
+        "launch": "2008-06-11",
+        "end": null
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Low Earth orbit, about 535 km up, tilted 26°. Circles Earth every 96 minutes.",
+        "altitudeKm": 535
+      },
+      "band": "gammaRay",
+      "wavelengths": "Gamma rays, 8 keV to over 300 GeV",
+      "aperture": "No mirror: the Large Area Telescope tracks gamma rays as they turn into particle pairs. Sees 2.4 steradians at once.",
+      "highlight": "Found about ten times more gamma-ray sources than were known before, including hundreds of pulsars, and the giant Fermi bubbles above and below the Milky Way.",
+      "whyThere": "Gamma rays never reach the ground; the air stops them. A low orbit tilted only 26° keeps Fermi mostly clear of the South Atlantic Anomaly, a patch of strong radiation where its detectors have to pause.",
+      "stationKeeping": "**Pointing.** Reaction wheels swing it around the sky, and magnetic torquers unload them against Earth's magnetic field.\n\n**Orbit.** No regular boosts. Its thrusters are saved for steering it into the ocean at the end of the mission. They have been fired once: in April 2012, to dodge a dead Soviet satellite.",
+      "sources": [
+        {
+          "title": "Mission page",
+          "url": "https://fermi.gsfc.nasa.gov/science/eteu/about"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "tess",
+      "name": "TESS",
+      "fullName": "Transiting Exoplanet Survey Satellite",
+      "agencies": [
+        "nasa"
+      ],
+      "agenciesText": "NASA (led by MIT)",
+      "status": "active",
+      "dates": {
+        "launch": "2018-04-18",
+        "end": null
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Elliptical orbit locked to the Moon (2:1), about 17 to 59 Earth radii out. One lap takes about 13.7 days.",
+        "altitudeKm": null
+      },
+      "band": "optIR",
+      "wavelengths": "Red and near-infrared, about 600–1000 nm",
+      "aperture": "Four cameras, 10 cm effective aperture each, 24° × 24° field each",
+      "highlight": "Surveys nearly the whole sky for planets crossing in front of nearby bright stars. Thousands of planet candidates so far.",
+      "whyThere": "Its orbit takes exactly half as long as the Moon's, so the Moon's pull stays balanced and the orbit is stable for decades with little fuel. Out there Earth blocks little of the sky, and every 13.7 days TESS swings close to Earth to send its data home.",
+      "stationKeeping": "**Pointing.** Reaction wheels hold each patch of sky steady, and small thrusters unload them.\n\n**Orbit.** Its orbit in step with the Moon is naturally stable, so it needs only occasional small trims.",
+      "sources": [
+        {
+          "title": "Mission page",
+          "url": "https://heasarc.gsfc.nasa.gov/docs/tess/what-is-tess.html"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "xmm",
+      "name": "XMM-Newton",
+      "fullName": "X-ray Multi-Mirror Mission",
+      "agencies": [
+        "esa"
+      ],
+      "agenciesText": "ESA",
+      "status": "active",
+      "dates": {
+        "launch": "1999-12-10",
+        "end": null
+      },
+      "location": {
+        "kind": "earthOrbit",
+        "orbit": "Very elliptical high orbit, about 48 hours per lap. Launched to 7,000 km by 114,000 km; the orbit has since drifted.",
+        "altitudeKm": null
+      },
+      "band": "xRay",
+      "wavelengths": "X-rays, about 0.15–12 keV; optical monitor 180–600 nm",
+      "aperture": "Three X-ray mirror modules (58 nested mirrors each, up to 0.7 m across) plus a 30 cm optical monitor",
+      "highlight": "Largest X-ray collecting area of its time. Studies matter falling into black holes, galaxy clusters, and gamma-ray bursts. ESA extended its operations again in June 2026.",
+      "whyThere": "X-rays need space. The long, high orbit keeps XMM-Newton out of the radiation belts for most of each two-day lap, so it can take long, uninterrupted exposures of faint sources.",
+      "stationKeeping": "**Pointing.** Reaction wheels turn it, and thrusters unload them. Since 2013 it has run all four wheels at once, which cut the fuel used for unloading and stretched the mission by years.\n\n**Orbit.** Its high orbit needs no regular boosts, but the Moon's and Sun's pull slowly change its shape.",
+      "sources": [
+        {
+          "title": "Mission page",
+          "url": "https://sci.esa.int/xmm-newton/47370-fact-sheet"
+        },
+        {
+          "title": "ESA extends 13 science missions, June 2026 (ESA)",
+          "url": "https://www.esa.int/Science_Exploration/Space_Science/ESA_science_missions_get_green_light_for_new_discoveries"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "jwst",
+      "name": "JWST",
+      "fullName": "James Webb Space Telescope",
+      "agencies": [
+        "nasa",
+        "esa",
+        "csa"
+      ],
+      "agenciesText": "NASA / ESA / CSA",
+      "status": "active",
+      "dates": {
+        "launch": "2021-12-25",
+        "end": null
+      },
+      "location": {
+        "kind": "sunEarthL2",
+        "orbit": "Halo orbit around L2, about 1.5 million km from Earth.",
+        "altitudeKm": null
+      },
+      "band": "infrared",
+      "wavelengths": "Visible red to mid-infrared, 0.6–28.5 µm",
+      "aperture": "6.5 m mirror, 18 gold-coated segments",
+      "highlight": "Sees galaxies from the universe's first few hundred million years and reads the chemistry of exoplanet atmospheres.",
+      "whyThere": "Webb sees heat (infrared), so it must be very cold. At L2 the Sun, Earth and Moon are all on the same side, so one sunshield blocks all three and keeps the telescope below about −220 °C. L2 also moves around the Sun with Earth, so the radio link stays steady.",
+      "stationKeeping": "**Pointing.** Reaction wheels turn it, and a fine guidance sensor locks onto guide stars. Sunlight pressing on the tennis-court-sized sunshield slowly builds up spin in the wheels, so thrusters unload them a few times a month.\n\n**Orbit.** An orbit around L2 is unstable: left alone, Webb would drift away. Small thruster burns about every three weeks keep it on its halo path.",
+      "sources": [
+        {
+          "title": "Mission page",
+          "url": "https://science.nasa.gov/mission/webb/fact-sheet"
+        },
+        {
+          "title": "Webb momentum management (STScI)",
+          "url": "https://jwst-docs.stsci.edu/jwst-observatory-hardware/jwst-momentum-management"
+        },
+        {
+          "title": "Webb L2 station keeping (NASA, PDF)",
+          "url": "https://ntrs.nasa.gov/api/citations/20190028877/downloads/20190028877.pdf"
+        }
+      ],
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "gaia",
+      "name": "Gaia",
+      "fullName": "Gaia",
+      "agencies": [
+        "esa"
+      ],
+      "agenciesText": "ESA",
+      "status": "retired",
+      "dates": {
+        "launch": "2013-12-19",
+        "end": "2025-03-27"
+      },
+      "location": {
+        "kind": "sunEarthL2",
+        "orbit": "Worked from an orbit around L2. Switched off in 2025 and parked in a retirement orbit around the Sun.",
+        "altitudeKm": null
+      },
+      "band": "optical",
+      "wavelengths": "Visible, about 330–1050 nm",
+      "aperture": "Two 1.45 m × 0.5 m mirrors",
+      "highlight": "Mapped the positions, distances and motions of nearly 2 billion stars: the most precise 3D map of the Milky Way.",
+      "whyThere": "To measure star positions to better than a millionth of a degree, Gaia needed a steady temperature and a sky without Earth in it. L2 gave both: the Sun, Earth and Moon stay behind it, and nothing passes between it and the stars.",
+      "stationKeeping": "**Pointing.** No reaction wheels. Gaia spun slowly, and tiny cold-gas thrusters (puffs of nitrogen) kept the spin perfectly smooth, because any jitter would spoil its star positions.\n\n**Orbit.** Chemical thrusters made regular burns to stay around L2. When the cold gas ran low in 2025, the mission ended and it was moved into a retirement orbit around the Sun.",
+      "sources": [
+        {
+          "title": "Mission page",
+          "url": "https://www.esa.int/Enabling_Support/Operations/Farewell_Gaia!_Spacecraft_operations_come_to_an_end"
+        },
+        {
+          "title": "Gaia service module (ESA)",
+          "url": "https://sci.esa.int/web/gaia/-/40130-service-module"
+        }
+      ],
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "euclid",
+      "name": "Euclid",
+      "fullName": "Euclid",
+      "agencies": [
+        "esa",
+        "nasa"
+      ],
+      "agenciesText": "ESA (with NASA)",
+      "status": "active",
+      "dates": {
+        "launch": "2023-07-01",
+        "end": null
+      },
+      "location": {
+        "kind": "sunEarthL2",
+        "orbit": "Large orbit around L2 (about 1 million km wide), 1.5 million km from Earth.",
+        "altitudeKm": null
+      },
+      "band": "optIR",
+      "wavelengths": "Visible (0.53–0.92 µm) and near-infrared (0.92–2.02 µm)",
+      "aperture": "1.2 m mirror",
+      "highlight": "Surveying over a third of the sky and more than a billion galaxies to map dark matter and dark energy. Its first big data release (Nov 2026) holds about 900 million galaxies, from 13 months of observing.",
+      "whyThere": "Euclid maps billions of galaxies, which needs a cold, very steady telescope and a sky without Earth in the way. At L2 the Sun, Earth and Moon stay behind its shield.",
+      "stationKeeping": "**Pointing.** Reaction wheels turn and hold it, guided by a fine guidance sensor that locks onto stars.\n\n**Orbit.** An orbit around L2 is unstable, so thrusters make small station-keeping burns to stay on it.",
+      "sources": [
+        {
+          "title": "Mission page",
+          "url": "https://sci.esa.int/web/euclid/-/fact-sheet"
+        },
+        {
+          "title": "Euclid DR1 data release, Nov 2026 (CNES)",
+          "url": "https://cnes.fr/en/node/2969"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "planck",
+      "name": "Planck",
+      "fullName": "Planck",
+      "agencies": [
+        "esa"
+      ],
+      "agenciesText": "ESA",
+      "status": "retired",
+      "dates": {
+        "launch": "2009-05-14",
+        "end": "2013-10-23"
+      },
+      "location": {
+        "kind": "sunEarthL2",
+        "orbit": "Worked from an orbit around L2, about 1.5 million km from Earth.",
+        "altitudeKm": null
+      },
+      "band": "microwave",
+      "wavelengths": "Microwave, 27 GHz to 1 THz",
+      "aperture": "1.9 m × 1.5 m mirror (1.5 m effective)",
+      "highlight": "Most detailed map of the cosmic microwave background, the leftover glow of the Big Bang.",
+      "whyThere": "Planck measured the faint microwave glow left from the Big Bang, so its detectors were cooled to a tenth of a degree above absolute zero. At L2 the Sun, Earth and Moon stayed on one side, away from those detectors.",
+      "stationKeeping": "**Pointing.** Planck spun once a minute, sweeping its detectors across the sky in big circles. About every 50 minutes small 1-newton thrusters nudged its spin axis 2 arcminutes along, so the circles slowly covered the whole sky.\n\n**Orbit.** A station-keeping burn about every eight weeks kept it around L2.",
+      "sources": [
+        {
+          "title": "Mission page",
+          "url": "https://sci.esa.int/web/planck/-/47365-fact-sheet"
+        },
+        {
+          "title": "Planck scanning (ESA)",
+          "url": "https://wiki.cosmos.esa.int/planck-legacy-archive/index.php/Survey_scanning_and_performance"
+        }
+      ],
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "roman",
+      "name": "Roman",
+      "fullName": "Nancy Grace Roman Space Telescope",
+      "agencies": [
+        "nasa"
+      ],
+      "agenciesText": "NASA",
+      "status": "commissioning",
+      "dates": {
+        "launch": "2026-08-30",
+        "end": null
+      },
+      "location": {
+        "kind": "sunEarthL2",
+        "orbit": "Quasi-halo orbit around L2, about 1.5 million km from Earth. Arrived 8 Dec 2026, 100 days after launch.",
+        "altitudeKm": null
+      },
+      "band": "optIR",
+      "wavelengths": "Blue to near-infrared, 0.48–2.3 µm",
+      "aperture": "2.4 m mirror, same size as Hubble's, with a field of view about 100 times wider",
+      "highlight": "Launched on a Falcon Heavy; first images released 7 Dec 2026. Will survey huge areas of sky for dark energy, distant supernovae, and planets found by microlensing. Still commissioning; full science is planned to start by 1 Jan 2027.",
+      "whyThere": "Roman will survey huge areas of sky in infrared. L2 keeps it cold and steady, with the Sun, Earth and Moon always on one side, and lets it watch the same fields for weeks at a time.",
+      "stationKeeping": "**Pointing.** Reaction wheels turn and hold it, guided by star sensors.\n\n**Orbit.** An orbit around L2 is unstable, so thrusters make small station-keeping burns to stay on it. The burn that settled it into orbit on 8 Dec 2026 lasted 6 seconds and changed its speed by just 13 cm/s, using less than 1 kg of fuel. NASA says the fuel left could last more than 20 years.",
+      "sources": [
+        {
+          "title": "Mission page",
+          "url": "https://science.nasa.gov/mission/roman-space-telescope/roman-launch/"
+        },
+        {
+          "title": "Roman arrives at L2, Dec 2026 (NASA)",
+          "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "spitzer",
+      "name": "Spitzer",
+      "fullName": "Spitzer Space Telescope",
+      "agencies": [
+        "nasa"
+      ],
+      "agenciesText": "NASA",
+      "status": "retired",
+      "dates": {
+        "launch": "2003-08-25",
+        "end": "2020-01-30"
+      },
+      "location": {
+        "kind": "sunOrbit",
+        "orbit": "Earth-trailing orbit around the Sun, drifting slowly farther behind Earth.",
+        "altitudeKm": null
+      },
+      "band": "infrared",
+      "wavelengths": "Infrared, about 3.6–160 µm",
+      "aperture": "85 cm mirror",
+      "highlight": "Found the seven Earth-size planets of TRAPPIST-1. Took 36.5 million raw images over 16.4 years.",
+      "whyThere": "An infrared telescope near Earth is warmed by Earth's own heat. By trailing Earth around the Sun, Spitzer drifted away from that heat and could cool itself by radiating into space, so it needed far less coolant.",
+      "stationKeeping": "**Pointing.** Reaction wheels turned it, and cold nitrogen gas thrusters unloaded them.\n\n**Orbit.** None needed: it simply drifted behind Earth around the Sun. As it fell farther behind it had to tilt more and more to point its antenna home.",
+      "sources": [
+        {
+          "title": "Mission page",
+          "url": "https://science.nasa.gov/missions/spitzer/nasas-spitzer-space-telescope-ends-mission-of-astronomical-discovery"
+        }
+      ],
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "kepler",
+      "name": "Kepler",
+      "fullName": "Kepler Space Telescope",
+      "agencies": [
+        "nasa"
+      ],
+      "agenciesText": "NASA",
+      "status": "retired",
+      "dates": {
+        "launch": "2009-03-07",
+        "end": "2018-10-30"
+      },
+      "location": {
+        "kind": "sunOrbit",
+        "orbit": "Earth-trailing orbit around the Sun. Retired in place, far from Earth.",
+        "altitudeKm": null
+      },
+      "band": "optical",
+      "wavelengths": "Visible, about 430–890 nm",
+      "aperture": "0.95 m aperture (1.4 m primary mirror behind it)",
+      "highlight": "More than 2,600 planet discoveries. Showed that 20–50% of stars may have Earth-size planets in their habitable zones.",
+      "whyThere": "Kepler stared at one patch of sky for four years, watching stars dim as planets crossed them. Trailing Earth around the Sun kept Earth and the Moon out of its view and its pointing very steady.",
+      "stationKeeping": "**Pointing.** Kepler had four reaction wheels and needed three. One failed in July 2012 and a second in May 2013. The K2 mission then balanced it like a pencil against the gentle push of sunlight, using the two wheels left plus thrusters. It was retired in October 2018 when its fuel ran out.\n\n**Orbit.** None needed: it trailed Earth around the Sun.",
+      "sources": [
+        {
+          "title": "Mission page",
+          "url": "https://www.nasa.gov/news-release/nasa-retires-kepler-space-telescope-passes-planet-hunting-torch"
+        }
+      ],
+      "checked": "2026-11-25"
+    }
+  ]
+}
