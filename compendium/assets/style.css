@@ -133,3 +133,7 @@ svg.fan text{fill:rgba(255,255,255,.6);font-size:11px}
 .tag.f-reentered{background:rgba(255,170,80,.18);color:#ffb870}
 .entry section.now p{font-size:18px;color:#fff}
 .table .tag{white-space:nowrap}
+/* 2026-12-17 ground telescopes */
+.tag.f-building{background:rgba(143,199,255,.15);color:var(--blue)}
+/* tag for light band / kind (the old class "band" also matched the page band section and got its margins) */
+.tag.kind{background:rgba(143,199,255,.15);color:var(--blue)}

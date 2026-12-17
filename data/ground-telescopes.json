@@ -1,0 +1,1023 @@
+{
+  "schemaVersion": 1,
+  "category": "ground-telescopes",
+  "title": "Ground telescopes",
+  "description": "The biggest telescopes and detectors on the ground, of every kind: where they are, how big, and whether they still work.",
+  "labels": {
+    "status": {
+      "working": "Working",
+      "building": "Being built",
+      "retired": "Retired"
+    },
+    "type": {
+      "optical": {
+        "name": "Optical / infrared",
+        "icon": "🔭"
+      },
+      "radio": {
+        "name": "Radio",
+        "icon": "📡"
+      },
+      "mm": {
+        "name": "Millimetre",
+        "icon": "📡"
+      },
+      "solar": {
+        "name": "Solar",
+        "icon": "☀️"
+      },
+      "gammaShower": {
+        "name": "Gamma-ray (air showers)",
+        "icon": "✨"
+      },
+      "neutrino": {
+        "name": "Neutrino",
+        "icon": "🧊"
+      },
+      "gravWave": {
+        "name": "Gravitational waves",
+        "icon": "〰️"
+      }
+    },
+    "location.kind": {
+      "ground": {
+        "name": "On the ground"
+      }
+    },
+    "location.site": {
+      "hawaii": "Hawaii",
+      "northChile": "Northern Chile",
+      "karoo": "Karoo, South Africa",
+      "canaries": "Canary Islands",
+      "arizona": "Arizona"
+    },
+    "fate.kind": {
+      "working": {
+        "name": "Working",
+        "short": "Working"
+      },
+      "building": {
+        "name": "Being built",
+        "short": "Being built"
+      },
+      "retired": {
+        "name": "Retired",
+        "short": "Retired"
+      },
+      "destroyed": {
+        "name": "Destroyed",
+        "short": "Destroyed"
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "gtc",
+      "name": "GTC",
+      "fullName": "Gran Telescopio Canarias",
+      "agencies": [],
+      "operatorText": "IAC, with Mexico (UNAM) and the University of Florida",
+      "country": "Spain",
+      "status": "working",
+      "dates": {
+        "opened": "2007-07-13",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 28.75661,
+        "lonDeg": -17.89203,
+        "elevationM": 2267,
+        "place": "Roque de los Muchachos, La Palma, Canary Islands",
+        "site": "canaries"
+      },
+      "type": "optical",
+      "sizeM": 10.4,
+      "sizeText": "10.4 m mirror of 36 hexagonal segments",
+      "wavelengths": "Visible and infrared",
+      "highlight": "The world's largest single optical telescope mirror (10.4 m). Science began in 2009.",
+      "whyThere": "A mountaintop on a small island in the Atlantic, 2,267 m up: above much of the air and away from big city lights.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working, on La Palma, 2,267 m up."
+      },
+      "sources": [
+        {
+          "title": "Gran Telescopio Canarias (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Gran_Telescopio_Canarias"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "keck",
+      "name": "Keck",
+      "fullName": "W. M. Keck Observatory (Keck I and II)",
+      "agencies": [
+        "nasa"
+      ],
+      "operatorText": "Caltech, University of California, with NASA",
+      "country": "United States",
+      "status": "working",
+      "dates": {
+        "opened": "1990-11-24",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 19.8263,
+        "lonDeg": -155.47441,
+        "elevationM": 4145,
+        "place": "Mauna Kea, Hawaii",
+        "site": "hawaii"
+      },
+      "type": "optical",
+      "sizeM": 10.0,
+      "sizeText": "Two 10 m mirrors, each 36 hexagonal segments",
+      "wavelengths": "Visible and near-infrared",
+      "highlight": "Pioneered big segmented mirrors and laser guide star adaptive optics, which undo the blur of the air. A workhorse for finding exoplanets.",
+      "whyThere": "Mauna Kea's summit, 4,145 m up in the middle of the Pacific, is one of the world's most important sites for astronomy: above most of the air's water vapour and far from big cities.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Both telescopes working, near the summit of Mauna Kea, 4,145 m up."
+      },
+      "sources": [
+        {
+          "title": "W. M. Keck Observatory (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/W._M._Keck_Observatory"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "subaru",
+      "name": "Subaru",
+      "fullName": "Subaru Telescope",
+      "agencies": [],
+      "operatorText": "National Astronomical Observatory of Japan (NAOJ)",
+      "country": "Japan (sited in the United States)",
+      "status": "working",
+      "dates": {
+        "opened": "1999-01",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 19.8256,
+        "lonDeg": -155.4761,
+        "elevationM": 4139,
+        "place": "Mauna Kea, Hawaii",
+        "site": "hawaii"
+      },
+      "type": "optical",
+      "sizeM": 8.2,
+      "sizeText": "8.2 m single mirror",
+      "wavelengths": "Visible and infrared",
+      "highlight": "Its Hyper Suprime-Cam, a 900-megapixel camera with a field 1.5° wide, maps huge areas of sky. With TESS it found the planet Gliese 12 b in 2024.",
+      "whyThere": "Run by Japan's national observatory, it sits on Mauna Kea, 4,139 m up, next to Keck.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working on Mauna Kea. Back observing since March 2024, after a pause that began in September 2023."
+      },
+      "sources": [
+        {
+          "title": "Subaru Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Subaru_Telescope"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "vlt",
+      "name": "VLT",
+      "fullName": "Very Large Telescope",
+      "agencies": [],
+      "operatorText": "European Southern Observatory (ESO)",
+      "country": "Chile (ESO, a European organisation)",
+      "status": "working",
+      "dates": {
+        "opened": "1998-05",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": -24.6275,
+        "lonDeg": -70.4042,
+        "elevationM": 2636,
+        "place": "Cerro Paranal, Atacama Desert",
+        "site": "northChile"
+      },
+      "type": "optical",
+      "sizeM": 8.2,
+      "sizeText": "Four 8.2 m Unit Telescopes plus four movable 1.8 m Auxiliary Telescopes",
+      "wavelengths": "Ultraviolet to mid-infrared, 0.3–20 µm",
+      "highlight": "Took the first direct picture of a planet around another star (Beta Pictoris b), and tracks stars orbiting the black hole at the centre of the Milky Way.",
+      "whyThere": "The Atacama Desert is one of the driest places on Earth, so most nights are clear, and at 2,636 m it is above much of the air.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working, about 320 nights a year."
+      },
+      "sources": [
+        {
+          "title": "Very Large Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Very_Large_Telescope"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "salt",
+      "name": "SALT",
+      "fullName": "Southern African Large Telescope",
+      "agencies": [],
+      "operatorText": "South African Astronomical Observatory, with partners in Germany, Poland, the US, UK and New Zealand",
+      "country": "South Africa",
+      "status": "working",
+      "dates": {
+        "opened": "2005-09-01",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": -32.375918,
+        "lonDeg": 20.810757,
+        "elevationM": 1798,
+        "place": "Sutherland, Karoo, Northern Cape",
+        "site": "karoo"
+      },
+      "type": "optical",
+      "sizeM": 9.2,
+      "sizeText": "91 hexagonal segments, 11.1 × 9.8 m; 9.2 m effective",
+      "wavelengths": "Visible",
+      "highlight": "The largest optical telescope in the Southern Hemisphere. Its mirror stays tilted at one fixed angle and the instruments move to follow the stars, so it can reach about 70% of the sky.",
+      "whyThere": "The Karoo is dry, high and very dark, with few people nearby.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working near Sutherland in the Karoo."
+      },
+      "sources": [
+        {
+          "title": "Southern African Large Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Southern_African_Large_Telescope"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "lbt",
+      "name": "LBT",
+      "fullName": "Large Binocular Telescope",
+      "agencies": [],
+      "operatorText": "Arizona, Germany, Italy (INAF), Ohio State and Research Corporation",
+      "country": "United States",
+      "status": "working",
+      "dates": {
+        "opened": "2005-10-12",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 32.701308,
+        "lonDeg": -109.889064,
+        "elevationM": 3221,
+        "place": "Mount Graham, Arizona",
+        "site": "arizona"
+      },
+      "type": "optical",
+      "sizeM": 8.4,
+      "sizeText": "Two 8.4 m mirrors side by side, like 11.8 m together",
+      "wavelengths": "Visible and infrared",
+      "highlight": "Its two 8.4 m mirrors are the largest single-piece (not segmented) mirrors on any optical telescope. Both together first looked at the sky in January 2008.",
+      "whyThere": "A high mountain in the dry Arizona desert, 3,221 m up.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working on Mount Graham, 3,221 m up."
+      },
+      "sources": [
+        {
+          "title": "Large Binocular Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Large_Binocular_Telescope"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "rubin",
+      "name": "Rubin",
+      "fullName": "Vera C. Rubin Observatory",
+      "agencies": [],
+      "operatorText": "NSF and the US Department of Energy (NOIRLab and SLAC)",
+      "country": "United States (sited in Chile)",
+      "status": "working",
+      "dates": {
+        "opened": "2025-06-23",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": -30.24464,
+        "lonDeg": -70.74942,
+        "elevationM": 2673,
+        "place": "Cerro Pachón, Coquimbo Region",
+        "site": "northChile"
+      },
+      "type": "optical",
+      "sizeM": 8.4,
+      "sizeText": "8.4 m mirror and the largest digital camera ever built for astronomy: 3.2 gigapixels",
+      "wavelengths": "Visible and near-infrared",
+      "highlight": "Photographs the southern sky again and again for ten years, to catch anything that moves or changes. Expected to record about 20 billion galaxies.",
+      "whyThere": "A high, dry Chilean mountain with clear nights, and a view of the southern sky.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working. Its ten-year survey of the southern sky began in 2026."
+      },
+      "sources": [
+        {
+          "title": "Vera C. Rubin Observatory (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Vera_C._Rubin_Observatory"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "elt",
+      "name": "ELT",
+      "fullName": "Extremely Large Telescope",
+      "agencies": [],
+      "operatorText": "European Southern Observatory (ESO)",
+      "country": "Chile (ESO, a European organisation)",
+      "status": "building",
+      "dates": {
+        "opened": null,
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": -24.5893,
+        "lonDeg": -70.1916,
+        "elevationM": 3046,
+        "place": "Cerro Armazones, Atacama Desert",
+        "site": "northChile"
+      },
+      "type": "optical",
+      "sizeM": 39.3,
+      "sizeText": "39.3 m mirror of 798 hexagonal segments",
+      "wavelengths": "Visible and infrared",
+      "highlight": "When finished it will be the largest optical telescope ever, with a mirror almost four times wider than any working today.",
+      "whyThere": "A peak 3,046 m up in the Atacama, about 20 km from the VLT on Paranal: dry, dark and clear.",
+      "fate": {
+        "kind": "building",
+        "date": null,
+        "text": "Being built. First stone laid 26 May 2017; first light expected in March 2029."
+      },
+      "sources": [
+        {
+          "title": "Extremely Large Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Extremely_Large_Telescope"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "gmt",
+      "name": "GMT",
+      "fullName": "Giant Magellan Telescope",
+      "agencies": [],
+      "operatorText": "GMTO, a consortium from Australia, Brazil, Chile, Israel, South Korea, Taiwan and the US",
+      "country": "Chile (international)",
+      "status": "building",
+      "dates": {
+        "opened": null,
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": -29.0483,
+        "lonDeg": -70.6836,
+        "elevationM": 2516,
+        "place": "Las Campanas Observatory, Atacama Desert",
+        "site": "northChile"
+      },
+      "type": "optical",
+      "sizeM": 25.4,
+      "sizeText": "Seven 8.4 m mirrors forming one 25.4 m mirror",
+      "wavelengths": "Visible and infrared",
+      "highlight": "Seven 8.4 m mirrors that will work together as one 25.4 m mirror.",
+      "whyThere": "Las Campanas, 2,516 m up at the southern edge of the Atacama, has dark, dry, steady skies.",
+      "fate": {
+        "kind": "building",
+        "date": null,
+        "text": "Being built. All seven main mirrors were cast by 2023; first light is planned for the early 2030s."
+      },
+      "sources": [
+        {
+          "title": "Giant Magellan Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Giant_Magellan_Telescope"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "fast",
+      "name": "FAST",
+      "fullName": "Five-hundred-meter Aperture Spherical Telescope",
+      "agencies": [],
+      "operatorText": "National Astronomical Observatories, Chinese Academy of Sciences",
+      "country": "China",
+      "status": "working",
+      "dates": {
+        "opened": "2016-09-25",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 25.6531,
+        "lonDeg": 106.8567,
+        "elevationM": null,
+        "place": "Dawodang, Pingtang County, Guizhou",
+        "site": ""
+      },
+      "type": "radio",
+      "sizeM": 500,
+      "sizeText": "500 m dish; 300 m of it is used at any one time",
+      "wavelengths": "Radio, 70 MHz–3 GHz",
+      "highlight": "The largest single radio dish in the world. Found more than 1,000 pulsars by November 2024, more than all other telescopes found in the same time.",
+      "whyThere": "Built in a natural karst sinkhole, a ready-made bowl for a huge dish, the same idea as Arecibo.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working. Full operations since 11 Jan 2020."
+      },
+      "sources": [
+        {
+          "title": "FAST (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Five-hundred-meter_Aperture_Spherical_Telescope"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "arecibo",
+      "name": "Arecibo",
+      "fullName": "Arecibo Telescope",
+      "agencies": [
+        "nasa"
+      ],
+      "operatorText": "NSF (with NASA); run by Cornell, then SRI, then the University of Central Florida",
+      "country": "United States (Puerto Rico)",
+      "status": "retired",
+      "dates": {
+        "opened": "1963-11-01",
+        "end": "2020-12-01"
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 18.3442,
+        "lonDeg": -66.7528,
+        "elevationM": 498,
+        "place": "Arecibo, Puerto Rico",
+        "site": ""
+      },
+      "type": "radio",
+      "sizeM": 305,
+      "sizeText": "305 m fixed dish",
+      "wavelengths": "Radio, plus radar",
+      "highlight": "Found that Mercury turns once every 59 days, not 88 (1964). Sent the Arecibo message toward the star cluster M13 (1974). Found the first binary pulsar, which won a Nobel Prize.",
+      "whyThere": "Puerto Rico's karst sinkholes gave a natural bowl big enough for a 305 m dish.",
+      "fate": {
+        "kind": "destroyed",
+        "date": "2020-12-01",
+        "text": "Collapsed on 1 Dec 2020, after two support cables broke in August and November. Not rebuilt."
+      },
+      "sources": [
+        {
+          "title": "Arecibo Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Arecibo_Telescope"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "gbt",
+      "name": "Green Bank",
+      "fullName": "Robert C. Byrd Green Bank Telescope",
+      "agencies": [],
+      "operatorText": "Green Bank Observatory (NSF)",
+      "country": "United States",
+      "status": "working",
+      "dates": {
+        "opened": "2000-08-23",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 38.4331211,
+        "lonDeg": -79.839835,
+        "elevationM": null,
+        "place": "Green Bank, West Virginia",
+        "site": ""
+      },
+      "type": "radio",
+      "sizeM": 100,
+      "sizeText": "100 × 110 m dish with a surface that reshapes itself",
+      "wavelengths": "Radio, 0.1–116 GHz",
+      "highlight": "The world's largest fully steerable radio telescope. Built to replace the 300 ft telescope here, which collapsed in 1988.",
+      "whyThere": "It sits inside the US National Radio Quiet Zone, where radio transmitters are limited so they don't drown out faint signals from space.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working, scheduled every day of the year."
+      },
+      "sources": [
+        {
+          "title": "Green Bank Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Green_Bank_Telescope"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "effelsberg",
+      "name": "Effelsberg",
+      "fullName": "Effelsberg 100-m Radio Telescope",
+      "agencies": [],
+      "operatorText": "Max Planck Institute for Radio Astronomy",
+      "country": "Germany",
+      "status": "working",
+      "dates": {
+        "opened": "1972-08-01",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 50.5248,
+        "lonDeg": 6.8836,
+        "elevationM": 319,
+        "place": "Near Bad Münstereifel, Eifel hills",
+        "site": ""
+      },
+      "type": "radio",
+      "sizeM": 100,
+      "sizeText": "100 m dish",
+      "wavelengths": "Radio, 3.5 mm to 90 cm",
+      "highlight": "The world's largest fully steerable radio telescope for 29 years, until Green Bank took the title in 2000.",
+      "whyThere": "In the Eifel hills, about 1.3 km from the village of Effelsberg.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working, run from Bonn by the Max Planck Institute for Radio Astronomy."
+      },
+      "sources": [
+        {
+          "title": "Effelsberg 100-m Radio Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Effelsberg_100-m_Radio_Telescope"
+        },
+        {
+          "title": "Effelsberg technical data (MPIfR)",
+          "url": "https://www.mpifr-bonn.mpg.de/effelsberg/facts/technical_data"
+        },
+        {
+          "title": "Effelsberg station position (NASA IVS, PDF)",
+          "url": "https://ivscc.gsfc.nasa.gov/publications/ar2013/nseffelsberg.pdf"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "lovell",
+      "name": "Lovell",
+      "fullName": "Lovell Telescope, Jodrell Bank",
+      "agencies": [],
+      "operatorText": "University of Manchester",
+      "country": "United Kingdom",
+      "status": "working",
+      "dates": {
+        "opened": "1957",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 53.2365,
+        "lonDeg": -2.3084,
+        "elevationM": null,
+        "place": "Jodrell Bank, Cheshire",
+        "site": ""
+      },
+      "type": "radio",
+      "sizeM": 76.2,
+      "sizeText": "76.2 m dish",
+      "wavelengths": "Radio",
+      "highlight": "Found the rocket that carried Sputnik 1 by radar in October 1957, the year it was finished. Helped find many pulsars.",
+      "whyThere": "The University of Manchester's field station in rural Cheshire, away from city radio noise.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working. A protected (Grade I listed) landmark since 1988."
+      },
+      "sources": [
+        {
+          "title": "Lovell Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Lovell_Telescope"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "vla",
+      "name": "VLA",
+      "fullName": "Karl G. Jansky Very Large Array",
+      "agencies": [],
+      "operatorText": "National Radio Astronomy Observatory (NSF)",
+      "country": "United States",
+      "status": "working",
+      "dates": {
+        "opened": "1980",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 34.0787492,
+        "lonDeg": -107.6177275,
+        "elevationM": 2124,
+        "place": "Plains of San Agustin, New Mexico",
+        "site": ""
+      },
+      "type": "radio",
+      "sizeM": 25,
+      "sizeText": "28 dishes of 25 m on three 21 km arms; working together like one huge dish",
+      "wavelengths": "Radio, 74 MHz–50 GHz",
+      "highlight": "Received Voyager 2's signals from Neptune in 1989, and starred in the film Contact.",
+      "whyThere": "A wide, flat high plain in New Mexico, 2,124 m up, with room for 21 km arms.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working. A next-generation array (ngVLA) is planned."
+      },
+      "sources": [
+        {
+          "title": "Very Large Array (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Very_Large_Array"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "meerkat",
+      "name": "MeerKAT",
+      "fullName": "MeerKAT",
+      "agencies": [],
+      "operatorText": "South African Radio Astronomy Observatory (SARAO)",
+      "country": "South Africa",
+      "status": "working",
+      "dates": {
+        "opened": "2018-07-13",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": -30.71322,
+        "lonDeg": 21.44306,
+        "elevationM": null,
+        "place": "Karoo, Northern Cape",
+        "site": "karoo"
+      },
+      "type": "radio",
+      "sizeM": 13.5,
+      "sizeText": "64 dishes of 13.5 m",
+      "wavelengths": "Radio, 0.58–14.5 GHz",
+      "highlight": "Found giant radio bubbles above and below the centre of the Milky Way (2019).",
+      "whyThere": "The Karoo is remote; the array sits inside the Meerkat National Park.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working. Its 64 dishes will become part of SKA-Mid."
+      },
+      "sources": [
+        {
+          "title": "MeerKAT (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/MeerKAT"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ska",
+      "name": "SKA-Low",
+      "fullName": "Square Kilometre Array (SKA-Low)",
+      "agencies": [],
+      "operatorText": "SKA Observatory (14 member countries, headquarters at Jodrell Bank, UK)",
+      "country": "Australia (international)",
+      "status": "building",
+      "dates": {
+        "opened": "2025-03",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": -26.82417,
+        "lonDeg": 116.76444,
+        "elevationM": null,
+        "place": "Inyarrimanha Ilgari Bundara, Murchison, Western Australia",
+        "site": ""
+      },
+      "type": "radio",
+      "sizeM": null,
+      "sizeText": "About 131,000 small antennas",
+      "wavelengths": "Radio, 50–350 MHz",
+      "highlight": "One observatory on two continents: SKA-Low in Australia listens to low radio frequencies, SKA-Mid in South Africa to higher ones.",
+      "whyThere": "The Murchison region of Western Australia is remote and very radio-quiet.",
+      "fate": {
+        "kind": "building",
+        "date": null,
+        "text": "Being built since 5 Dec 2022. First image March 2025 with 1,000 antennas; completion expected around 2030. Its partner SKA-Mid is being built in South Africa."
+      },
+      "sources": [
+        {
+          "title": "Square Kilometre Array (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Square_Kilometre_Array"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "parkes",
+      "name": "Parkes",
+      "fullName": "Parkes Observatory (Murriyang)",
+      "agencies": [],
+      "operatorText": "CSIRO",
+      "country": "Australia",
+      "status": "working",
+      "dates": {
+        "opened": "1961",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": -32.99778,
+        "lonDeg": 148.26292,
+        "elevationM": null,
+        "place": "Near Parkes, New South Wales",
+        "site": ""
+      },
+      "type": "radio",
+      "sizeM": 64,
+      "sizeText": "64 m dish",
+      "wavelengths": "Radio",
+      "highlight": "Relayed live TV of the Apollo 11 Moon landing. Found the first fast radio burst (2007). More than half of all known pulsars were found here.",
+      "whyThere": "About 20 km north of the town of Parkes.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working. It helped track Artemis II in April 2026."
+      },
+      "sources": [
+        {
+          "title": "Parkes Observatory (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Parkes_Observatory"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "gmrt",
+      "name": "GMRT",
+      "fullName": "Giant Metrewave Radio Telescope",
+      "agencies": [],
+      "operatorText": "National Centre for Radio Astrophysics (TIFR)",
+      "country": "India",
+      "status": "working",
+      "dates": {
+        "opened": null,
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 19.096517,
+        "lonDeg": 74.049742,
+        "elevationM": null,
+        "place": "Near Narayangaon, Pune district",
+        "site": ""
+      },
+      "type": "radio",
+      "sizeM": 45,
+      "sizeText": "30 dishes of 45 m, spread up to 25 km apart",
+      "wavelengths": "Radio, 50–1,500 MHz",
+      "highlight": "Helped find TGSS J1530+1049 in 2018, then the most distant known radio galaxy.",
+      "whyThere": "About 80 km north of Pune.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working, after an upgrade (uGMRT). Built 1984 to 1996."
+      },
+      "sources": [
+        {
+          "title": "Giant Metrewave Radio Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Giant_Metrewave_Radio_Telescope"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "alma",
+      "name": "ALMA",
+      "fullName": "Atacama Large Millimeter/submillimeter Array",
+      "agencies": [],
+      "operatorText": "ESO (Europe), NSF/NRAO (North America), NAOJ (East Asia), with Chile",
+      "country": "Chile (international)",
+      "status": "working",
+      "dates": {
+        "opened": "2013-03-13",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": -23.0193,
+        "lonDeg": -67.7532,
+        "elevationM": 5059,
+        "place": "Chajnantor plateau, Atacama Desert",
+        "site": "northChile"
+      },
+      "type": "mm",
+      "sizeM": 12,
+      "sizeText": "66 dishes: 54 of 12 m and 12 of 7 m",
+      "wavelengths": "Millimetre and submillimetre, 0.32–3.6 mm",
+      "highlight": "Imaged rings in the dust disk around the young star HL Tauri (2014), where planets are forming. Part of the Event Horizon Telescope that took the first picture of a black hole (2019).",
+      "whyThere": "Water vapour blocks millimetre waves, so ALMA sits on a plateau 5,000 m up in one of the driest deserts on Earth.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working, 5,000 m up."
+      },
+      "sources": [
+        {
+          "title": "ALMA (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Atacama_Large_Millimeter_Array"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "dkist",
+      "name": "Inouye",
+      "fullName": "Daniel K. Inouye Solar Telescope",
+      "agencies": [],
+      "operatorText": "National Solar Observatory (NSF)",
+      "country": "United States",
+      "status": "working",
+      "dates": {
+        "opened": "2019-12",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 20.7047,
+        "lonDeg": -156.1767,
+        "elevationM": 3084,
+        "place": "Haleakalā, Maui, Hawaii",
+        "site": "hawaii"
+      },
+      "type": "solar",
+      "sizeM": 4,
+      "sizeText": "4 m mirror",
+      "wavelengths": "Visible and infrared, 0.38–5 µm",
+      "highlight": "The largest solar telescope in the world.",
+      "whyThere": "Haleakalā, 3,084 m up on Maui, has clear, steady daytime air for watching the Sun.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working. Science observations began in February 2022."
+      },
+      "sources": [
+        {
+          "title": "Daniel K. Inouye Solar Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Daniel_K._Inouye_Solar_Telescope"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ligo",
+      "name": "LIGO",
+      "fullName": "Laser Interferometer Gravitational-Wave Observatory",
+      "agencies": [],
+      "operatorText": "Caltech and MIT, funded by NSF",
+      "country": "United States",
+      "status": "working",
+      "dates": {
+        "opened": "2002-08",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 46.45528,
+        "lonDeg": -119.40778,
+        "elevationM": null,
+        "place": "Hanford, Washington, and Livingston, Louisiana",
+        "site": ""
+      },
+      "type": "gravWave",
+      "sizeM": null,
+      "sizeText": "Two L-shaped detectors with 4 km arms (pin: Hanford; Livingston is at 30.56° N, 90.77° W)",
+      "wavelengths": "Gravitational waves",
+      "highlight": "Felt the first gravitational waves ever detected, from two black holes merging 1.3 billion light-years away (14 Sep 2015). Its founders won the 2017 Nobel Prize in Physics.",
+      "whyThere": "Two detectors about 3,000 km apart: a wave reaches them up to 10 ms apart, which tells scientists which direction it came from.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working between observing runs. The fourth run ended 18 Nov 2025; a shorter run is planned from January 2027."
+      },
+      "sources": [
+        {
+          "title": "LIGO (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/LIGO"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "icecube",
+      "name": "IceCube",
+      "fullName": "IceCube Neutrino Observatory",
+      "agencies": [],
+      "operatorText": "University of Wisconsin–Madison and partners",
+      "country": "Antarctica (United States station)",
+      "status": "working",
+      "dates": {
+        "opened": "2010-12-18",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": -89.99,
+        "lonDeg": -63.4531,
+        "elevationM": null,
+        "place": "Amundsen–Scott South Pole Station",
+        "site": ""
+      },
+      "type": "neutrino",
+      "sizeM": null,
+      "sizeText": "Sensors spread through a cubic kilometre of ice, 1,450–2,450 m deep",
+      "wavelengths": "Neutrinos",
+      "highlight": "Traced a high-energy neutrino to a distant galaxy, the blazar TXS 0506+056 (2018), and saw neutrinos from the plane of the Milky Way (2023).",
+      "whyThere": "Neutrinos almost never hit anything, so you need a huge, very clear detector. The deep Antarctic ice is both, and it is dark.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working. An upgrade with more sensors was finished in February 2026."
+      },
+      "sources": [
+        {
+          "title": "IceCube Neutrino Observatory (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory"
+        }
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hess",
+      "name": "H.E.S.S.",
+      "fullName": "High Energy Stereoscopic System",
+      "agencies": [],
+      "operatorText": "International collaboration",
+      "country": "Namibia",
+      "status": "working",
+      "dates": {
+        "opened": "2002",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": -23.27133,
+        "lonDeg": 16.5,
+        "elevationM": 1800,
+        "place": "Khomas Highland, near Gamsberg",
+        "site": ""
+      },
+      "type": "gammaShower",
+      "sizeM": 28,
+      "sizeText": "Four 12 m telescopes plus one 28 m telescope",
+      "wavelengths": "Gamma rays, 0.03–100 TeV (seen through the flashes of light they make in the air)",
+      "highlight": "Found more than 90 very-high-energy gamma-ray sources by 2014, and in 2016 reported extremely energetic particles coming from the Milky Way's central black hole.",
+      "whyThere": "Southern sky, dry highlands 1,800 m up with dark nights. The telescopes catch the faint blue flash a gamma ray makes when it hits the air.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Working since 2002; the big 28 m telescope joined in 2012."
+      },
+      "sources": [
+        {
+          "title": "H.E.S.S. (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/High_Energy_Stereoscopic_System"
+        }
+      ],
+      "checked": "2026-12-17"
+    }
+  ]
+}
