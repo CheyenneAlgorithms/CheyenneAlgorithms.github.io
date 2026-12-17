@@ -114,3 +114,16 @@ svg.fan text{fill:rgba(255,255,255,.6);font-size:11px}
  table thead th:nth-child(n+4),table tbody td:nth-child(n+4){display:none}
  .hero{min-height:760px}.hero .moon{display:none}.hero .in{padding-top:120px}.counts{gap:16px 34px}.counts div{font-size:36px}
 }
+/* 2026-12-17 front page: four doors right under the intro, smaller search */
+.quick{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.quick .qd{display:flex;align-items:center;gap:10px;padding:10px 15px;border-radius:14px;background:rgba(30,34,48,.55);border:1px solid rgba(255,255,255,.18);font:500 15px var(--font);color:#fff;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:border-color .2s,background .2s}
+.quick .qd:hover{border-color:rgba(255,255,255,.45);background:rgba(40,46,64,.7)}
+.quick .qi{font-size:20px}
+.quick .qn{font-size:12px;font-weight:600;letter-spacing:.1em;opacity:.75}
+.quick .qd.blue .qn{color:var(--blue)}.quick .qd.pink .qn{color:var(--pink)}.quick .qd.gold .qn{color:var(--gold)}.quick .qd.green .qn{color:var(--green)}
+.search{margin-top:18px;max-width:380px}
+.search input{height:42px;font-size:15px;padding:0 18px}
+#hits{top:48px;min-width:min(560px,90vw)}
+.counts a{display:block;font:200 36px/1 var(--thin);color:#fff}
+.counts a:hover span{color:#fff}
+.counts a span{display:block;font:500 12px var(--font);letter-spacing:.2em;color:rgba(255,255,255,.65);margin-top:10px}
