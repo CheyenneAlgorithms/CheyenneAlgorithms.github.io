@@ -53,7 +53,7 @@ Latitudes are degrees north, longitudes degrees east (west is negative).
 
 ## Space telescopes: extra fields
 
-`agenciesText` (display line), `band` (key from `labels.band`), `wavelengths`,
+`website` (`{"title", "url"}`, required: the mission's own official or archive site), `agenciesText` (display line), `band` (key from `labels.band`), `wavelengths`,
 `aperture`, `highlight`, `whyThere`, `stationKeeping` (paragraphs separated
 by a blank line, `**bold**` allowed).
 

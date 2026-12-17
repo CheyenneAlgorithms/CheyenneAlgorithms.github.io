@@ -102,6 +102,10 @@
       "highlight": "Pinned down the expansion rate and age of the universe (about 13.8 billion years), and helped show the expansion is speeding up.",
       "whyThere": "Above the air, which blurs starlight and blocks most ultraviolet. The low orbit was chosen so Space Shuttle crews could reach it: astronauts repaired and upgraded it on five servicing missions (1993–2009).",
       "stationKeeping": "**Pointing.** Yes, Hubble uses gyroscopes, but only to sense how it is turning. Four reaction wheels do the turning, and fine guidance sensors lock onto guide stars for the last tiny correction. Magnetic torquers push against Earth's magnetic field to unload the wheels. Only two of its six gyros still work, so since June 2024 it has observed with just one, keeping the other in reserve.\n\n**Orbit.** Hubble has no thrusters at all, so nothing holds its orbit up. Thin air drags it slowly lower, and only a boost from a visiting spacecraft could raise it.",
+      "website": {
+        "title": "NASA: Hubble Space Telescope",
+        "url": "https://science.nasa.gov/mission/hubble/"
+      },
       "sources": [
         {
           "title": "Mission page",
@@ -147,6 +151,10 @@
       "highlight": "Sharpest X-ray images ever taken: black holes, supernova remnants, and the Bullet Cluster evidence for dark matter.",
       "whyThere": "Earth's air absorbs X-rays completely, so X-ray telescopes must fly in space. The long, high orbit keeps Chandra above the radiation belts most of the time and lets it stare at one target for many hours without Earth getting in the way.",
       "stationKeeping": "**Pointing.** Reaction wheels turn and hold it, steered by star trackers and gyros. Small thrusters unload the wheels now and then.\n\n**Orbit.** Its high orbit is far above the air, so it needs no regular boosts.",
+      "website": {
+        "title": "Chandra X-ray Observatory",
+        "url": "https://chandra.harvard.edu/"
+      },
       "sources": [
         {
           "title": "Mission page",
@@ -184,6 +192,10 @@
       "highlight": "Found about ten times more gamma-ray sources than were known before, including hundreds of pulsars, and the giant Fermi bubbles above and below the Milky Way.",
       "whyThere": "Gamma rays never reach the ground; the air stops them. A low orbit tilted only 26° keeps Fermi mostly clear of the South Atlantic Anomaly, a patch of strong radiation where its detectors have to pause.",
       "stationKeeping": "**Pointing.** Reaction wheels swing it around the sky, and magnetic torquers unload them against Earth's magnetic field.\n\n**Orbit.** No regular boosts. Its thrusters are saved for steering it into the ocean at the end of the mission. They have been fired once: in April 2012, to dodge a dead Soviet satellite.",
+      "website": {
+        "title": "NASA: Fermi",
+        "url": "https://fermi.gsfc.nasa.gov/"
+      },
       "sources": [
         {
           "title": "Mission page",
@@ -221,6 +233,10 @@
       "highlight": "Surveys nearly the whole sky for planets crossing in front of nearby bright stars. Thousands of planet candidates so far.",
       "whyThere": "Its orbit takes exactly half as long as the Moon's, so the Moon's pull stays balanced and the orbit is stable for decades with little fuel. Out there Earth blocks little of the sky, and every 13.7 days TESS swings close to Earth to send its data home.",
       "stationKeeping": "**Pointing.** Reaction wheels hold each patch of sky steady, and small thrusters unload them.\n\n**Orbit.** Its orbit in step with the Moon is naturally stable, so it needs only occasional small trims.",
+      "website": {
+        "title": "NASA: TESS",
+        "url": "https://science.nasa.gov/mission/tess/"
+      },
       "sources": [
         {
           "title": "Mission page",
@@ -258,6 +274,10 @@
       "highlight": "Largest X-ray collecting area of its time. Studies matter falling into black holes, galaxy clusters, and gamma-ray bursts. ESA extended its operations again in June 2026.",
       "whyThere": "X-rays need space. The long, high orbit keeps XMM-Newton out of the radiation belts for most of each two-day lap, so it can take long, uninterrupted exposures of faint sources.",
       "stationKeeping": "**Pointing.** Reaction wheels turn it, and thrusters unload them. Since 2013 it has run all four wheels at once, which cut the fuel used for unloading and stretched the mission by years.\n\n**Orbit.** Its high orbit needs no regular boosts, but the Moon's and Sun's pull slowly change its shape.",
+      "website": {
+        "title": "ESA: XMM-Newton",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/XMM-Newton"
+      },
       "sources": [
         {
           "title": "Mission page",
@@ -301,6 +321,10 @@
       "highlight": "Sees galaxies from the universe's first few hundred million years and reads the chemistry of exoplanet atmospheres.",
       "whyThere": "Webb sees heat (infrared), so it must be very cold. At L2 the Sun, Earth and Moon are all on the same side, so one sunshield blocks all three and keeps the telescope below about −220 °C. L2 also moves around the Sun with Earth, so the radio link stays steady.",
       "stationKeeping": "**Pointing.** Reaction wheels turn it, and a fine guidance sensor locks onto guide stars. Sunlight pressing on the tennis-court-sized sunshield slowly builds up spin in the wheels, so thrusters unload them a few times a month.\n\n**Orbit.** An orbit around L2 is unstable: left alone, Webb would drift away. Small thruster burns about every three weeks keep it on its halo path.",
+      "website": {
+        "title": "NASA: James Webb Space Telescope",
+        "url": "https://science.nasa.gov/mission/webb/"
+      },
       "sources": [
         {
           "title": "Mission page",
@@ -346,6 +370,10 @@
       "highlight": "Mapped the positions, distances and motions of nearly 2 billion stars: the most precise 3D map of the Milky Way.",
       "whyThere": "To measure star positions to better than a millionth of a degree, Gaia needed a steady temperature and a sky without Earth in it. L2 gave both: the Sun, Earth and Moon stay behind it, and nothing passes between it and the stars.",
       "stationKeeping": "**Pointing.** No reaction wheels. Gaia spun slowly, and tiny cold-gas thrusters (puffs of nitrogen) kept the spin perfectly smooth, because any jitter would spoil its star positions.\n\n**Orbit.** Chemical thrusters made regular burns to stay around L2. When the cold gas ran low in 2025, the mission ended and it was moved into a retirement orbit around the Sun.",
+      "website": {
+        "title": "ESA: Gaia",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia"
+      },
       "sources": [
         {
           "title": "Mission page",
@@ -388,6 +416,10 @@
       "highlight": "Surveying over a third of the sky and more than a billion galaxies to map dark matter and dark energy. Its first big data release (Nov 2026) holds about 900 million galaxies, from 13 months of observing.",
       "whyThere": "Euclid maps billions of galaxies, which needs a cold, very steady telescope and a sky without Earth in the way. At L2 the Sun, Earth and Moon stay behind its shield.",
       "stationKeeping": "**Pointing.** Reaction wheels turn and hold it, guided by a fine guidance sensor that locks onto stars.\n\n**Orbit.** An orbit around L2 is unstable, so thrusters make small station-keeping burns to stay on it.",
+      "website": {
+        "title": "ESA: Euclid",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Euclid"
+      },
       "sources": [
         {
           "title": "Mission page",
@@ -429,6 +461,10 @@
       "highlight": "Most detailed map of the cosmic microwave background, the leftover glow of the Big Bang.",
       "whyThere": "Planck measured the faint microwave glow left from the Big Bang, so its detectors were cooled to a tenth of a degree above absolute zero. At L2 the Sun, Earth and Moon stayed on one side, away from those detectors.",
       "stationKeeping": "**Pointing.** Planck spun once a minute, sweeping its detectors across the sky in big circles. About every 50 minutes small 1-newton thrusters nudged its spin axis 2 arcminutes along, so the circles slowly covered the whole sky.\n\n**Orbit.** A station-keeping burn about every eight weeks kept it around L2.",
+      "website": {
+        "title": "ESA: Planck",
+        "url": "https://sci.esa.int/web/planck"
+      },
       "sources": [
         {
           "title": "Mission page",
@@ -470,6 +506,10 @@
       "highlight": "Launched on a Falcon Heavy; first images released 7 Dec 2026. Will survey huge areas of sky for dark energy, distant supernovae, and planets found by microlensing. Still commissioning; full science is planned to start by 1 Jan 2027.",
       "whyThere": "Roman will survey huge areas of sky in infrared. L2 keeps it cold and steady, with the Sun, Earth and Moon always on one side, and lets it watch the same fields for weeks at a time.",
       "stationKeeping": "**Pointing.** Reaction wheels turn and hold it, guided by star sensors.\n\n**Orbit.** An orbit around L2 is unstable, so thrusters make small station-keeping burns to stay on it. The burn that settled it into orbit on 8 Dec 2026 lasted 6 seconds and changed its speed by just 13 cm/s, using less than 1 kg of fuel. NASA says the fuel left could last more than 20 years.",
+      "website": {
+        "title": "NASA: Nancy Grace Roman Space Telescope",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/"
+      },
       "sources": [
         {
           "title": "Mission page",
@@ -511,6 +551,10 @@
       "highlight": "Found the seven Earth-size planets of TRAPPIST-1. Took 36.5 million raw images over 16.4 years.",
       "whyThere": "An infrared telescope near Earth is warmed by Earth's own heat. By trailing Earth around the Sun, Spitzer drifted away from that heat and could cool itself by radiating into space, so it needed far less coolant.",
       "stationKeeping": "**Pointing.** Reaction wheels turned it, and cold nitrogen gas thrusters unloaded them.\n\n**Orbit.** None needed: it simply drifted behind Earth around the Sun. As it fell farther behind it had to tilt more and more to point its antenna home.",
+      "website": {
+        "title": "NASA: Spitzer Space Telescope",
+        "url": "https://science.nasa.gov/mission/spitzer/"
+      },
       "sources": [
         {
           "title": "Mission page",
@@ -548,6 +592,10 @@
       "highlight": "More than 2,600 planet discoveries. Showed that 20–50% of stars may have Earth-size planets in their habitable zones.",
       "whyThere": "Kepler stared at one patch of sky for four years, watching stars dim as planets crossed them. Trailing Earth around the Sun kept Earth and the Moon out of its view and its pointing very steady.",
       "stationKeeping": "**Pointing.** Kepler had four reaction wheels and needed three. One failed in July 2012 and a second in May 2013. The K2 mission then balanced it like a pencil against the gentle push of sunlight, using the two wheels left plus thrusters. It was retired in October 2018 when its fuel ran out.\n\n**Orbit.** None needed: it trailed Earth around the Sun.",
+      "website": {
+        "title": "NASA: Kepler / K2",
+        "url": "https://science.nasa.gov/mission/kepler/"
+      },
       "sources": [
         {
           "title": "Mission page",
@@ -590,6 +638,10 @@
         "date": "2000-06-04",
         "text": "Steered down into the Pacific Ocean on 4 Jun 2000. NASA's first deliberate, controlled deorbit of a satellite; pieces that survived fell in the sea."
       },
+      "website": {
+        "title": "NASA HEASARC: Compton Gamma Ray Observatory",
+        "url": "https://heasarc.gsfc.nasa.gov/docs/cgro/cossc/"
+      },
       "sources": [
         {
           "title": "Compton Gamma Ray Observatory (Wikipedia)",
@@ -627,6 +679,10 @@
         "kind": "reentered",
         "date": "2011-10-23",
         "text": "Fell back uncontrolled on 23 Oct 2011, over the Bay of Bengal east of India, 12 years after it was switched off."
+      },
+      "website": {
+        "title": "NASA HEASARC: ROSAT",
+        "url": "https://heasarc.gsfc.nasa.gov/docs/rosat/rosat.html"
       },
       "sources": [
         {
@@ -666,6 +722,10 @@
         "date": "1996-09-30",
         "text": "Switched off 30 Sep 1996 for budget reasons, still working. Left in its high orbit, drifting slowly west."
       },
+      "website": {
+        "title": "MAST: IUE archive (STScI)",
+        "url": "https://archive.stsci.edu/iue/"
+      },
       "sources": [
         {
           "title": "International Ultraviolet Explorer (Wikipedia)",
@@ -701,6 +761,10 @@
         "kind": "offInOrbit",
         "date": "1983-11-21",
         "text": "Its helium ran out on 21 Nov 1983, after 10 months. Still circling Earth about 900 km up; in Jan 2020 it was predicted to pass about 12 m from another dead satellite, and no new debris was seen."
+      },
+      "website": {
+        "title": "IRSA: IRAS (Caltech/IPAC)",
+        "url": "https://irsa.ipac.caltech.edu/Missions/iras.html"
       },
       "sources": [
         {
@@ -738,6 +802,10 @@
         "kind": "offInOrbit",
         "date": "1993-12-23",
         "text": "Science ended 23 Dec 1993. Still circling Earth about 900 km up."
+      },
+      "website": {
+        "title": "NASA LAMBDA: COBE",
+        "url": "https://lambda.gsfc.nasa.gov/product/cobe/"
       },
       "sources": [
         {
@@ -780,6 +848,10 @@
         "date": "2010-10-20",
         "text": "Switched off 20 Oct 2010 after 9 years. Pushed away from L2 first, so it now circles the Sun on its own."
       },
+      "website": {
+        "title": "NASA: WMAP",
+        "url": "https://science.nasa.gov/mission/wmap/wmap-overview/"
+      },
       "sources": [
         {
           "title": "Wilkinson Microwave Anisotropy Probe (Wikipedia)",
@@ -816,6 +888,10 @@
         "kind": "offAroundSun",
         "date": "2013-06-17",
         "text": "Its helium ran out on 29 Apr 2013. Switched off 17 Jun 2013 after being pushed away from L2; now circles the Sun on its own."
+      },
+      "website": {
+        "title": "ESA: Herschel",
+        "url": "https://sci.esa.int/web/herschel"
       },
       "sources": [
         {
@@ -854,6 +930,10 @@
         "date": "1982",
         "text": "Fell back into the air and burned up in 1982, about a year after its fuel ran out."
       },
+      "website": {
+        "title": "NASA HEASARC: Einstein Observatory (HEAO-2)",
+        "url": "https://heasarc.gsfc.nasa.gov/docs/einstein/heao2.html"
+      },
       "sources": [
         {
           "title": "Einstein Observatory (Wikipedia)",
@@ -890,6 +970,10 @@
         "kind": "offInOrbit",
         "date": "1993-08",
         "text": "Switched off Aug 1993. Still in its long oval orbit around Earth (tracked Dec 2026)."
+      },
+      "website": {
+        "title": "ESA: Hipparcos",
+        "url": "https://www.cosmos.esa.int/web/hipparcos"
       },
       "sources": [
         {
@@ -931,6 +1015,10 @@
         "date": "2024-11-02",
         "text": "Air drag pulled it down, and it burned up on 2 Nov 2024, three months after its last survey."
       },
+      "website": {
+        "title": "NASA: WISE / NEOWISE",
+        "url": "https://science.nasa.gov/mission/neowise/"
+      },
       "sources": [
         {
           "title": "Wide-field Infrared Survey Explorer (Wikipedia)",
@@ -969,6 +1057,10 @@
         "kind": "offInOrbit",
         "date": "2025-02-28",
         "text": "Science ended 28 Feb 2025. Still circling Earth; a 2015 burn set it up to fall back safely in 2029."
+      },
+      "website": {
+        "title": "ESA: INTEGRAL",
+        "url": "https://sci.esa.int/web/integral"
       },
       "sources": [
         {
