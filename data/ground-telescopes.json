@@ -49,7 +49,8 @@
       "northChile": "Northern Chile",
       "karoo": "Karoo, South Africa",
       "canaries": "Canary Islands",
-      "arizona": "Arizona"
+      "arizona": "Arizona",
+      "socal": "Southern California"
     },
     "fate.kind": {
       "working": {
@@ -112,7 +113,8 @@
           "url": "https://en.wikipedia.org/wiki/Gran_Telescopio_Canarias"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "keck",
@@ -157,7 +159,8 @@
           "url": "https://en.wikipedia.org/wiki/W._M._Keck_Observatory"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "subaru",
@@ -200,7 +203,8 @@
           "url": "https://en.wikipedia.org/wiki/Subaru_Telescope"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "vlt",
@@ -243,7 +247,8 @@
           "url": "https://en.wikipedia.org/wiki/Very_Large_Telescope"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "salt",
@@ -286,7 +291,8 @@
           "url": "https://en.wikipedia.org/wiki/Southern_African_Large_Telescope"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "lbt",
@@ -329,7 +335,8 @@
           "url": "https://en.wikipedia.org/wiki/Large_Binocular_Telescope"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "rubin",
@@ -372,7 +379,8 @@
           "url": "https://en.wikipedia.org/wiki/Vera_C._Rubin_Observatory"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "elt",
@@ -415,7 +423,8 @@
           "url": "https://en.wikipedia.org/wiki/Extremely_Large_Telescope"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "gmt",
@@ -458,7 +467,8 @@
           "url": "https://en.wikipedia.org/wiki/Giant_Magellan_Telescope"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "fast",
@@ -501,7 +511,8 @@
           "url": "https://en.wikipedia.org/wiki/Five-hundred-meter_Aperture_Spherical_Telescope"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "arecibo",
@@ -546,7 +557,8 @@
           "url": "https://en.wikipedia.org/wiki/Arecibo_Telescope"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": true
     },
     {
       "id": "gbt",
@@ -589,7 +601,8 @@
           "url": "https://en.wikipedia.org/wiki/Green_Bank_Telescope"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "effelsberg",
@@ -640,7 +653,8 @@
           "url": "https://ivscc.gsfc.nasa.gov/publications/ar2013/nseffelsberg.pdf"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "lovell",
@@ -683,7 +697,8 @@
           "url": "https://en.wikipedia.org/wiki/Lovell_Telescope"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": true
     },
     {
       "id": "vla",
@@ -726,7 +741,8 @@
           "url": "https://en.wikipedia.org/wiki/Very_Large_Array"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "meerkat",
@@ -769,7 +785,8 @@
           "url": "https://en.wikipedia.org/wiki/MeerKAT"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "ska",
@@ -812,7 +829,8 @@
           "url": "https://en.wikipedia.org/wiki/Square_Kilometre_Array"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "parkes",
@@ -855,7 +873,8 @@
           "url": "https://en.wikipedia.org/wiki/Parkes_Observatory"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": true
     },
     {
       "id": "gmrt",
@@ -898,7 +917,8 @@
           "url": "https://en.wikipedia.org/wiki/Giant_Metrewave_Radio_Telescope"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "alma",
@@ -941,7 +961,8 @@
           "url": "https://en.wikipedia.org/wiki/Atacama_Large_Millimeter_Array"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "dkist",
@@ -984,7 +1005,8 @@
           "url": "https://en.wikipedia.org/wiki/Daniel_K._Inouye_Solar_Telescope"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "ligo",
@@ -1027,7 +1049,8 @@
           "url": "https://en.wikipedia.org/wiki/LIGO"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "icecube",
@@ -1070,7 +1093,8 @@
           "url": "https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
     },
     {
       "id": "hess",
@@ -1113,7 +1137,320 @@
           "url": "https://en.wikipedia.org/wiki/High_Energy_Stereoscopic_System"
         }
       ],
-      "checked": "2026-12-17"
+      "checked": "2026-12-17",
+      "historic": false
+    },
+    {
+      "id": "wilson",
+      "name": "Mount Wilson",
+      "fullName": "Hooker 100-inch Telescope, Mount Wilson Observatory",
+      "agencies": [],
+      "operatorText": "Mount Wilson Institute (Carnegie Institution until 1989)",
+      "country": "United States",
+      "status": "working",
+      "dates": {
+        "opened": "1917-11-02",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 34.22503,
+        "lonDeg": -118.05719,
+        "elevationM": 1742,
+        "place": "Mount Wilson, near Pasadena, California",
+        "site": "socal"
+      },
+      "type": "optical",
+      "sizeM": 2.54,
+      "sizeText": "100-inch (2.5 m) mirror",
+      "wavelengths": "Visible light",
+      "highlight": "Where Edwin Hubble found a Cepheid star in the Andromeda nebula in 1923, proving it is a galaxy outside the Milky Way, and where Hubble and Humason showed in 1929 that the universe is expanding. The world's largest telescope from 1917 to 1949.",
+      "whyThere": "The warm air and smog that settle over Los Angeles stay below the peak, leaving the mountain some of the steadiest air in North America. City lights now limit deep-sky work.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Used for public viewing nights since 2014, the world's largest telescope dedicated to the public. The CHARA array on the same mountain still does research."
+      },
+      "website": {
+        "title": "Mount Wilson Observatory",
+        "url": "https://www.mtwilson.edu/"
+      },
+      "sources": [
+        {
+          "title": "Hooker Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Hooker_Telescope"
+        },
+        {
+          "title": "Mount Wilson Observatory (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Mount_Wilson_Observatory"
+        }
+      ],
+      "checked": "2026-12-17",
+      "historic": true
+    },
+    {
+      "id": "palomar",
+      "name": "Palomar (Hale)",
+      "fullName": "Hale Telescope, Palomar Observatory",
+      "agencies": [],
+      "operatorText": "Caltech",
+      "country": "United States",
+      "status": "working",
+      "dates": {
+        "opened": "1949-01-26",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 33.35628,
+        "lonDeg": -116.86489,
+        "elevationM": 1713,
+        "place": "Palomar Mountain, San Diego County, California",
+        "site": "socal"
+      },
+      "type": "optical",
+      "sizeM": 5.08,
+      "sizeText": "200-inch (5.1 m) mirror",
+      "wavelengths": "Visible and infrared",
+      "highlight": "The world's largest telescope from 1949 to 1976. Quasars were first recognised as very distant objects from spectra taken with it, and it recorded the spectrum of 'Oumuamua, the first known visitor from another star system, in 2017.",
+      "whyThere": "George Ellery Hale proposed it in 1928; Caltech built it on Palomar Mountain with a $6 million grant from the Rockefeller Foundation.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Still used for research every clear night."
+      },
+      "website": {
+        "title": "Caltech Palomar Observatory: Hale Telescope",
+        "url": "https://sites.astro.caltech.edu/palomar/about/telescopes/hale.html"
+      },
+      "sources": [
+        {
+          "title": "Hale Telescope (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Hale_Telescope"
+        },
+        {
+          "title": "Palomar Observatory (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Palomar_Observatory"
+        }
+      ],
+      "checked": "2026-12-17",
+      "historic": true
+    },
+    {
+      "id": "yerkes",
+      "name": "Yerkes",
+      "fullName": "Yerkes Observatory 40-inch Refractor",
+      "agencies": [],
+      "operatorText": "Yerkes Future Foundation (University of Chicago until 2018)",
+      "country": "United States",
+      "status": "working",
+      "dates": {
+        "opened": "1897",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 42.5703,
+        "lonDeg": -88.5567,
+        "elevationM": 334,
+        "place": "Williams Bay, Wisconsin",
+        "site": ""
+      },
+      "type": "optical",
+      "sizeM": 1.02,
+      "sizeText": "40-inch (1 m) lens",
+      "wavelengths": "Visible light",
+      "highlight": "The largest refractor (a telescope with a lens, not a mirror) ever successfully used for astronomy. Founded by George Ellery Hale and paid for by Charles T. Yerkes.",
+      "whyThere": "On Geneva Lake, with good weather and well away from the lights and smoke of Chicago, which a railway linked it to.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Closed by the University of Chicago in 2018, reopened for public tours in 2022 by the Yerkes Future Foundation. The telescope is being restored."
+      },
+      "website": {
+        "title": "Yerkes Observatory",
+        "url": "https://yerkesobservatory.org/"
+      },
+      "sources": [
+        {
+          "title": "Yerkes Observatory (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Yerkes_Observatory"
+        }
+      ],
+      "checked": "2026-12-17",
+      "historic": true
+    },
+    {
+      "id": "lick",
+      "name": "Lick",
+      "fullName": "Great Lick Refractor, Lick Observatory",
+      "agencies": [],
+      "operatorText": "University of California Observatories",
+      "country": "United States",
+      "status": "working",
+      "dates": {
+        "opened": "1888-01-03",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 37.3411,
+        "lonDeg": -121.6431,
+        "elevationM": 1283,
+        "place": "Mount Hamilton, near San Jose, California",
+        "site": ""
+      },
+      "type": "optical",
+      "sizeM": 0.91,
+      "sizeText": "36-inch (91 cm) lens",
+      "wavelengths": "Visible light",
+      "highlight": "The world's first permanently occupied mountain-top observatory and the largest refractor in the world from 1888 to 1897. E. E. Barnard found Jupiter's moon Amalthea with it in 1892. James Lick, who paid for it, is buried beneath it.",
+      "whyThere": "James Lick chose the summit of Mount Hamilton himself: dark, clean and with very calm night air.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Still a research observatory. A storm on 25 Dec 2025 tore half the shutter off the Great Refractor's dome; the telescope wasn't damaged."
+      },
+      "website": {
+        "title": "Lick Observatory (UC Observatories)",
+        "url": "https://www.ucolick.org/main/"
+      },
+      "sources": [
+        {
+          "title": "Lick Observatory (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Lick_Observatory"
+        }
+      ],
+      "checked": "2026-12-17",
+      "historic": true
+    },
+    {
+      "id": "lowell",
+      "name": "Lowell",
+      "fullName": "Lowell Observatory, Mars Hill",
+      "agencies": [],
+      "operatorText": "Lowell Observatory (private, non-profit)",
+      "country": "United States",
+      "status": "working",
+      "dates": {
+        "opened": "1894",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 35.20278,
+        "lonDeg": -111.66444,
+        "elevationM": 2210,
+        "place": "Flagstaff, Arizona",
+        "site": "arizona"
+      },
+      "type": "optical",
+      "sizeM": 0.61,
+      "sizeText": "24-inch (61 cm) Clark refractor (1896) and the 13-inch (33 cm) Pluto Discovery Telescope",
+      "wavelengths": "Visible light",
+      "highlight": "Clyde Tombaugh found Pluto here on 18 February 1930 with the 13-inch Pluto Discovery Telescope. Between 1912 and 1914 Vesto Slipher measured galaxies racing away from us, early evidence for the expanding universe.",
+      "whyThere": "Percival Lowell built it to study Mars, and picked Flagstaff for its height, dark night skies and the railroad.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "Open to the public, with the 24-inch Clark used for viewing. Lowell's research now uses the 4.3 m Lowell Discovery Telescope near Happy Jack, Arizona."
+      },
+      "website": {
+        "title": "Lowell Observatory",
+        "url": "https://lowell.edu/"
+      },
+      "sources": [
+        {
+          "title": "Lowell Observatory (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Lowell_Observatory"
+        }
+      ],
+      "checked": "2026-12-17",
+      "historic": true
+    },
+    {
+      "id": "holmdel",
+      "name": "Holmdel Horn",
+      "fullName": "Holmdel Horn Antenna, Bell Labs",
+      "agencies": [],
+      "operatorText": "Holmdel Township (Bell Labs built it)",
+      "country": "United States",
+      "status": "retired",
+      "dates": {
+        "opened": "1959",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 40.39072,
+        "lonDeg": -74.18483,
+        "elevationM": null,
+        "place": "Crawford Hill, Holmdel, New Jersey",
+        "site": ""
+      },
+      "type": "radio",
+      "sizeM": 6.1,
+      "sizeText": "15 m long horn with a 6.1 m square opening",
+      "wavelengths": "Microwaves",
+      "highlight": "Arno Penzias and Robert Wilson found the cosmic microwave background with it in 1965: the leftover glow of the Big Bang. Nobel Prize in Physics, 1978.",
+      "whyThere": "Built in 1959 at a Bell Telephone Laboratories site for Project Echo, NASA's balloon satellites that bounced radio signals. The horn's walls block signals from outside its beam, which made it ideal for measuring very faint background radiation.",
+      "fate": {
+        "kind": "retired",
+        "date": null,
+        "text": "Still standing, a US National Historic Landmark since 1989. Holmdel Township bought it in January 2024 for a park. Its receiver is in the Deutsches Museum in Munich."
+      },
+      "sources": [
+        {
+          "title": "Holmdel Horn Antenna (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Holmdel_Horn_Antenna"
+        }
+      ],
+      "checked": "2026-12-17",
+      "historic": true
+    },
+    {
+      "id": "greenwich",
+      "name": "Greenwich",
+      "fullName": "Royal Observatory, Greenwich",
+      "agencies": [],
+      "operatorText": "Royal Museums Greenwich",
+      "country": "United Kingdom",
+      "status": "working",
+      "dates": {
+        "opened": "1676",
+        "end": null
+      },
+      "location": {
+        "kind": "ground",
+        "latDeg": 51.477,
+        "lonDeg": -0.0147,
+        "elevationM": 68,
+        "place": "Greenwich, London",
+        "site": ""
+      },
+      "type": "optical",
+      "sizeM": 0.71,
+      "sizeText": "28-inch (71 cm) Great Equatorial refractor (1893); the Airy Transit Circle marks the meridian",
+      "wavelengths": "Visible light",
+      "highlight": "Its Airy Transit Circle was chosen as the world's Prime Meridian, longitude 0°, in 1884. Founded by King Charles II in 1675 for navigation, with John Flamsteed as the first Astronomer Royal.",
+      "whyThere": "Built on a hill in a royal park by the Thames, designed by Christopher Wren. London's growth later drove the astronomers out: the move to Herstmonceux was finished in 1957.",
+      "fate": {
+        "kind": "working",
+        "date": null,
+        "text": "A museum now. The 28-inch is still shown to visitors, and the Annie Maunder Astrographic Telescope has done research since 2018."
+      },
+      "website": {
+        "title": "Royal Observatory (Royal Museums Greenwich)",
+        "url": "https://www.rmg.co.uk/royal-observatory"
+      },
+      "sources": [
+        {
+          "title": "Royal Observatory, Greenwich (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich"
+        }
+      ],
+      "checked": "2026-12-17",
+      "historic": true
     }
   ]
 }

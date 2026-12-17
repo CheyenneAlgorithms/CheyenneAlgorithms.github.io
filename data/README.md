@@ -7,7 +7,7 @@ both pick it up the next time they are built.
 | File | What's in it | Items |
 | --- | --- | --- |
 | `space-telescopes.json` | Telescopes that observe from space, past and present | 23 |
-| `ground-telescopes.json` | The biggest telescopes and detectors on the ground, every kind | 24 |
+| `ground-telescopes.json` | The biggest telescopes and detectors on the ground, every kind, plus historic landmarks | 31 |
 
 Planned: ground stations (DSN, ESTRACK…), Moon and Mars
 landing sites, interplanetary missions.
@@ -59,7 +59,7 @@ by a blank line, `**bold**` allowed).
 
 ## Ground telescopes: extra fields
 
-`website` (`{"title", "url"}`: the telescope's own official site, required,
+`historic` (true for landmarks where history was made), `website` (`{"title", "url"}`: the telescope's own official site, required unless historic with no site,
 shown at the top of the web page and the app card; the facts still come from
 `sources`), `operatorText`, `country`, `type` (key from `labels.type`),
 `sizeM`, `sizeText`, `wavelengths`, `highlight`, `whyThere`, `fate`.
