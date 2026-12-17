@@ -102,6 +102,10 @@
         "date": null,
         "text": "Working, on La Palma, 2,267 m up."
       },
+      "website": {
+        "title": "Gran Telescopio Canarias (GRANTECAN)",
+        "url": "https://www.gtc.iac.es/"
+      },
       "sources": [
         {
           "title": "Gran Telescopio Canarias (Wikipedia)",
@@ -143,6 +147,10 @@
         "date": null,
         "text": "Both telescopes working, near the summit of Mauna Kea, 4,145 m up."
       },
+      "website": {
+        "title": "W. M. Keck Observatory",
+        "url": "https://keckobservatory.org/"
+      },
       "sources": [
         {
           "title": "W. M. Keck Observatory (Wikipedia)",
@@ -181,6 +189,10 @@
         "kind": "working",
         "date": null,
         "text": "Working on Mauna Kea. Back observing since March 2024, after a pause that began in September 2023."
+      },
+      "website": {
+        "title": "Subaru Telescope (NAOJ)",
+        "url": "https://subarutelescope.org/en/"
       },
       "sources": [
         {
@@ -221,6 +233,10 @@
         "date": null,
         "text": "Working, about 320 nights a year."
       },
+      "website": {
+        "title": "ESO: Very Large Telescope",
+        "url": "https://www.eso.org/public/teles-instr/paranal-observatory/vlt/"
+      },
       "sources": [
         {
           "title": "Very Large Telescope (Wikipedia)",
@@ -259,6 +275,10 @@
         "kind": "working",
         "date": null,
         "text": "Working near Sutherland in the Karoo."
+      },
+      "website": {
+        "title": "Southern African Large Telescope",
+        "url": "https://www.salt.ac.za/"
       },
       "sources": [
         {
@@ -299,6 +319,10 @@
         "date": null,
         "text": "Working on Mount Graham, 3,221 m up."
       },
+      "website": {
+        "title": "Large Binocular Telescope Observatory",
+        "url": "https://www.lbto.org/"
+      },
       "sources": [
         {
           "title": "Large Binocular Telescope (Wikipedia)",
@@ -337,6 +361,10 @@
         "kind": "working",
         "date": null,
         "text": "Working. Its ten-year survey of the southern sky began in 2026."
+      },
+      "website": {
+        "title": "Vera C. Rubin Observatory",
+        "url": "https://rubinobservatory.org/"
       },
       "sources": [
         {
@@ -377,6 +405,10 @@
         "date": null,
         "text": "Being built. First stone laid 26 May 2017; first light expected in March 2029."
       },
+      "website": {
+        "title": "ESO: Extremely Large Telescope",
+        "url": "https://elt.eso.org/"
+      },
       "sources": [
         {
           "title": "Extremely Large Telescope (Wikipedia)",
@@ -416,6 +448,10 @@
         "date": null,
         "text": "Being built. All seven main mirrors were cast by 2023; first light is planned for the early 2030s."
       },
+      "website": {
+        "title": "Giant Magellan Telescope",
+        "url": "https://giantmagellan.org/"
+      },
       "sources": [
         {
           "title": "Giant Magellan Telescope (Wikipedia)",
@@ -454,6 +490,10 @@
         "kind": "working",
         "date": null,
         "text": "Working. Full operations since 11 Jan 2020."
+      },
+      "website": {
+        "title": "FAST (National Astronomical Observatories of China, in Chinese)",
+        "url": "https://fast.bao.ac.cn/"
       },
       "sources": [
         {
@@ -496,6 +536,10 @@
         "date": "2020-12-01",
         "text": "Collapsed on 1 Dec 2020, after two support cables broke in August and November. Not rebuilt."
       },
+      "website": {
+        "title": "Arecibo Observatory (NAIC)",
+        "url": "https://www.naic.edu/"
+      },
       "sources": [
         {
           "title": "Arecibo Telescope (Wikipedia)",
@@ -535,6 +579,10 @@
         "date": null,
         "text": "Working, scheduled every day of the year."
       },
+      "website": {
+        "title": "Green Bank Observatory: GBT",
+        "url": "https://greenbankobservatory.org/science/telescopes/gbt/"
+      },
       "sources": [
         {
           "title": "Green Bank Telescope (Wikipedia)",
@@ -573,6 +621,10 @@
         "kind": "working",
         "date": null,
         "text": "Working, run from Bonn by the Max Planck Institute for Radio Astronomy."
+      },
+      "website": {
+        "title": "Max Planck Institute for Radio Astronomy: Effelsberg",
+        "url": "https://www.mpifr-bonn.mpg.de/effelsberg"
       },
       "sources": [
         {
@@ -621,6 +673,10 @@
         "date": null,
         "text": "Working. A protected (Grade I listed) landmark since 1988."
       },
+      "website": {
+        "title": "Jodrell Bank (University of Manchester)",
+        "url": "https://www.jodrellbank.manchester.ac.uk/"
+      },
       "sources": [
         {
           "title": "Lovell Telescope (Wikipedia)",
@@ -659,6 +715,10 @@
         "kind": "working",
         "date": null,
         "text": "Working. A next-generation array (ngVLA) is planned."
+      },
+      "website": {
+        "title": "NRAO: Very Large Array",
+        "url": "https://science.nrao.edu/facilities/vla/"
       },
       "sources": [
         {
@@ -699,6 +759,10 @@
         "date": null,
         "text": "Working. Its 64 dishes will become part of SKA-Mid."
       },
+      "website": {
+        "title": "SARAO: MeerKAT",
+        "url": "https://www.sarao.ac.za/science/meerkat/"
+      },
       "sources": [
         {
           "title": "MeerKAT (Wikipedia)",
@@ -737,6 +801,10 @@
         "kind": "building",
         "date": null,
         "text": "Being built since 5 Dec 2022. First image March 2025 with 1,000 antennas; completion expected around 2030. Its partner SKA-Mid is being built in South Africa."
+      },
+      "website": {
+        "title": "SKAO: SKA-Low",
+        "url": "https://www.skao.int/en/explore/telescopes/ska-low"
       },
       "sources": [
         {
@@ -777,6 +845,10 @@
         "date": null,
         "text": "Working. It helped track Artemis II in April 2026."
       },
+      "website": {
+        "title": "CSIRO Parkes Observatory (Murriyang)",
+        "url": "https://www.parkes.atnf.csiro.au/"
+      },
       "sources": [
         {
           "title": "Parkes Observatory (Wikipedia)",
@@ -815,6 +887,10 @@
         "kind": "working",
         "date": null,
         "text": "Working, after an upgrade (uGMRT). Built 1984 to 1996."
+      },
+      "website": {
+        "title": "Giant Metrewave Radio Telescope (NCRA-TIFR)",
+        "url": "https://www.gmrt.ncra.tifr.res.in/"
       },
       "sources": [
         {
@@ -855,6 +931,10 @@
         "date": null,
         "text": "Working, 5,000 m up."
       },
+      "website": {
+        "title": "ALMA Observatory",
+        "url": "https://www.almaobservatory.org/en/"
+      },
       "sources": [
         {
           "title": "ALMA (Wikipedia)",
@@ -893,6 +973,10 @@
         "kind": "working",
         "date": null,
         "text": "Working. Science observations began in February 2022."
+      },
+      "website": {
+        "title": "NSO: Inouye Solar Telescope",
+        "url": "https://nso.edu/telescopes/inouye-solar-telescope/"
       },
       "sources": [
         {
@@ -933,6 +1017,10 @@
         "date": null,
         "text": "Working between observing runs. The fourth run ended 18 Nov 2025; a shorter run is planned from January 2027."
       },
+      "website": {
+        "title": "LIGO Laboratory (Caltech/MIT)",
+        "url": "https://www.ligo.caltech.edu/"
+      },
       "sources": [
         {
           "title": "LIGO (Wikipedia)",
@@ -972,6 +1060,10 @@
         "date": null,
         "text": "Working. An upgrade with more sensors was finished in February 2026."
       },
+      "website": {
+        "title": "IceCube Neutrino Observatory",
+        "url": "https://icecube.wisc.edu/"
+      },
       "sources": [
         {
           "title": "IceCube Neutrino Observatory (Wikipedia)",
@@ -1010,6 +1102,10 @@
         "kind": "working",
         "date": null,
         "text": "Working since 2002; the big 28 m telescope joined in 2012."
+      },
+      "website": {
+        "title": "H.E.S.S. Collaboration",
+        "url": "https://hess-experiment.eu/"
       },
       "sources": [
         {
