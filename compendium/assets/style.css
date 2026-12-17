@@ -127,3 +127,9 @@ svg.fan text{fill:rgba(255,255,255,.6);font-size:11px}
 .counts a{display:block;font:200 36px/1 var(--thin);color:#fff}
 .counts a:hover span{color:#fff}
 .counts a span{display:block;font:500 12px var(--font);letter-spacing:.2em;color:rgba(255,255,255,.65);margin-top:10px}
+/* 2026-12-17 telescope "where it is now" */
+.tag.f-working{background:rgba(120,220,150,.16);color:var(--green)}
+.tag.f-offInOrbit,.tag.f-offAroundSun{background:rgba(255,255,255,.1);color:#ccc}
+.tag.f-reentered{background:rgba(255,170,80,.18);color:#ffb870}
+.entry section.now p{font-size:18px;color:#fff}
+.table .tag{white-space:nowrap}
